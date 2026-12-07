@@ -1,0 +1,4343 @@
+{
+ "version": 1,
+ "course": "CSTE4103 — Cloud Computing (Practical)",
+ "courseAr": "الحوسبة السحابية — العملي",
+ "sections": [
+  {
+   "id": "lab1",
+   "title": "Lab 1",
+   "name": "Exploring Cloud Hosting Platforms",
+   "nameAr": "استكشاف منصات الاستضافة السحابية",
+   "questions": [
+    {
+     "id": "L1-001",
+     "lab": "Lab 1",
+     "type": "mcq",
+     "q": "In the AWS Management Console, where is the region selector?",
+     "options": [
+      "Top-right of the console",
+      "In the left navigation menu",
+      "Inside the Billing Dashboard",
+      "Inside the IAM page"
+     ],
+     "answer": 0,
+     "explain": "محدد المنطقة (Region selector) في AWS موجود أعلى اليمين، وكل مورد يعيش داخل منطقة جغرافية تختارها."
+    },
+    {
+     "id": "L1-002",
+     "lab": "Lab 1",
+     "type": "mcq",
+     "q": "In AWS, every resource lives in:",
+     "options": [
+      "A chosen geographic region",
+      "A Resource Group",
+      "A Project",
+      "A directory tenant"
+     ],
+     "answer": 0,
+     "explain": "في AWS كل مورد مرتبط بمنطقة جغرافية (Region) تختارها من محدد المنطقة. الـ Resource Group مفهوم Azure، والـ Project مفهوم GCP."
+    },
+    {
+     "id": "L1-003",
+     "lab": "Lab 1",
+     "type": "mcq",
+     "q": "Which AWS service provides virtual servers?",
+     "options": [
+      "EC2",
+      "S3",
+      "VPC",
+      "IAM"
+     ],
+     "answer": 0,
+     "explain": "EC2 هي خدمة الخوادم الافتراضية (Compute). S3 للتخزين الكائني، VPC للشبكات، IAM للهوية والصلاحيات."
+    },
+    {
+     "id": "L1-004",
+     "lab": "Lab 1",
+     "type": "mcq",
+     "q": "Which AWS service provides object storage?",
+     "options": [
+      "S3",
+      "EC2",
+      "VPC",
+      "Billing Dashboard"
+     ],
+     "answer": 0,
+     "explain": "S3 = Object Storage في AWS."
+    },
+    {
+     "id": "L1-005",
+     "lab": "Lab 1",
+     "type": "mcq",
+     "q": "Which AWS service is used for networking?",
+     "options": [
+      "VPC",
+      "S3",
+      "EC2",
+      "IAM"
+     ],
+     "answer": 0,
+     "explain": "VPC هي خدمة الشبكات (Networking) في AWS."
+    },
+    {
+     "id": "L1-006",
+     "lab": "Lab 1",
+     "type": "mcq",
+     "q": "What does the search bar in the AWS console let you do?",
+     "options": [
+      "Jump directly to any of 200+ AWS services by name",
+      "Change the region of all resources",
+      "Switch between organizational tenants",
+      "Pin metric tiles to the dashboard"
+     ],
+     "answer": 0,
+     "explain": "شريط البحث في AWS يوصلك مباشرة لأي خدمة من أكثر من 200 خدمة بالاسم."
+    },
+    {
+     "id": "L1-007",
+     "lab": "Lab 1",
+     "type": "mcq",
+     "q": "How is the left navigation of the AWS console organized?",
+     "options": [
+      "By service category (Compute, Storage, Database...)",
+      "By region",
+      "By price",
+      "By project"
+     ],
+     "answer": 0,
+     "explain": "القائمة اليسرى في AWS مرتبة حسب فئة الخدمة: Compute، Storage، Database..."
+    },
+    {
+     "id": "L1-008",
+     "lab": "Lab 1",
+     "type": "mcq",
+     "q": "What does the AWS Billing Dashboard provide?",
+     "options": [
+      "Real-time cost tracking and Free Tier usage alerts",
+      "A browser-based terminal",
+      "Bundling of VM, storage and network",
+      "Switching between tenants"
+     ],
+     "answer": 0,
+     "explain": "Billing Dashboard في AWS: تتبّع التكلفة لحظياً وتنبيهات استخدام الـ Free Tier."
+    },
+    {
+     "id": "L1-009",
+     "lab": "Lab 1",
+     "type": "mcq",
+     "q": "In Azure, what bundles related resources (VM + storage + network) as one manageable unit?",
+     "options": [
+      "Resource Group",
+      "Project",
+      "Region",
+      "Storage Account"
+     ],
+     "answer": 0,
+     "explain": "Resource Group هي طريقة Azure لتجميع الموارد المرتبطة (VM + تخزين + شبكة) كوحدة واحدة تُدار معاً."
+    },
+    {
+     "id": "L1-010",
+     "lab": "Lab 1",
+     "type": "mcq",
+     "q": "What is the Azure directory switcher (top bar) used for?",
+     "options": [
+      "Moving between organizational tenants",
+      "Selecting the region",
+      "Opening Cloud Shell",
+      "Viewing free-tier hours"
+     ],
+     "answer": 0,
+     "explain": "مبدّل الدليل (Directory switcher) أعلى Azure للتنقل بين الـ tenants التنظيمية، ومهم لحسابات الشركات والجامعات."
+    },
+    {
+     "id": "L1-011",
+     "lab": "Lab 1",
+     "type": "mcq",
+     "q": "Which Azure section provides budgets, alerts, and free-credit tracking in one place?",
+     "options": [
+      "Cost Management + Billing",
+      "Resource Groups",
+      "Storage Accounts",
+      "Virtual Machines"
+     ],
+     "answer": 0,
+     "explain": "Cost Management + Billing في Azure يجمع الميزانيات والتنبيهات وتتبع الرصيد المجاني في مكان واحد."
+    },
+    {
+     "id": "L1-012",
+     "lab": "Lab 1",
+     "type": "mcq",
+     "q": "Which statement about the Azure dashboard is correct?",
+     "options": [
+      "It is customizable: you can pin any resource or metric tile you use often",
+      "It cannot be changed",
+      "It only shows billing",
+      "It is a command-line terminal"
+     ],
+     "answer": 0,
+     "explain": "لوحة Azure قابلة للتخصيص، تستطيع تثبيت (pin) أي مورد أو مؤشر تستخدمه كثيراً."
+    },
+    {
+     "id": "L1-013",
+     "lab": "Lab 1",
+     "type": "mcq",
+     "q": "In Google Cloud, what is the core organizing unit that everything belongs to?",
+     "options": [
+      "Project",
+      "Resource Group",
+      "Subscription",
+      "Account"
+     ],
+     "answer": 0,
+     "explain": "في GCP كل شيء ينتمي إلى Project، وهو وحدة التنظيم الأساسية."
+    },
+    {
+     "id": "L1-014",
+     "lab": "Lab 1",
+     "type": "mcq",
+     "q": "A GCP Project is comparable to which Azure concept?",
+     "options": [
+      "Resource Group",
+      "Directory tenant",
+      "Storage Account",
+      "Cost Management"
+     ],
+     "answer": 0,
+     "explain": "حسب المختبر: الـ Project في GCP يشبه الـ Resource Group في Azure."
+    },
+    {
+     "id": "L1-015",
+     "lab": "Lab 1",
+     "type": "mcq",
+     "q": "What is Cloud Shell in Google Cloud?",
+     "options": [
+      "A free, browser-based terminal with no local setup needed",
+      "A paid virtual machine",
+      "A billing calculator",
+      "An object storage bucket"
+     ],
+     "answer": 0,
+     "explain": "Cloud Shell طرفية (terminal) مجانية داخل المتصفح، لا تحتاج أي إعداد محلي للعمل بسطر الأوامر."
+    },
+    {
+     "id": "L1-016",
+     "lab": "Lab 1",
+     "type": "mcq",
+     "q": "Where is the Google Cloud navigation menu?",
+     "options": [
+      "Top-left: a searchable, collapsible list of all products",
+      "Top-right next to the region selector",
+      "At the bottom of the page",
+      "Inside the Billing page only"
+     ],
+     "answer": 0,
+     "explain": "قائمة التنقل في GCP أعلى اليسار، وهي قائمة قابلة للبحث والطي لكل منتجات Google Cloud."
+    },
+    {
+     "id": "L1-017",
+     "lab": "Lab 1",
+     "type": "mcq",
+     "q": "What is the identity and access service in Azure?",
+     "options": [
+      "Microsoft Entra ID",
+      "Cloud IAM",
+      "IAM",
+      "Cost Management"
+     ],
+     "answer": 0,
+     "explain": "الهوية والصلاحيات: AWS = IAM، Azure = Microsoft Entra ID، GCP = Cloud IAM."
+    },
+    {
+     "id": "L1-018",
+     "lab": "Lab 1",
+     "type": "mcq",
+     "q": "What is the object storage service in Google Cloud?",
+     "options": [
+      "Cloud Storage",
+      "S3",
+      "Storage Account (Blob)",
+      "Compute Engine"
+     ],
+     "answer": 0,
+     "explain": "التخزين الكائني: AWS = S3، Azure = Storage Account (Blob)، GCP = Cloud Storage."
+    },
+    {
+     "id": "L1-019",
+     "lab": "Lab 1",
+     "type": "mcq",
+     "q": "What is the compute service in Google Cloud?",
+     "options": [
+      "Compute Engine",
+      "EC2",
+      "Virtual Machines",
+      "Cloud Shell"
+     ],
+     "answer": 0,
+     "explain": "الحوسبة: AWS = EC2، Azure = Virtual Machines، GCP = Compute Engine."
+    },
+    {
+     "id": "L1-020",
+     "lab": "Lab 1",
+     "type": "mcq",
+     "q": "What is the organizing unit in Azure, according to the cross-provider table?",
+     "options": [
+      "Subscription / Resource Group",
+      "Account / Region",
+      "Organization / Project",
+      "Droplet"
+     ],
+     "answer": 0,
+     "explain": "وحدة التنظيم: AWS = Account / Region، Azure = Subscription / Resource Group، GCP = Organization / Project."
+    },
+    {
+     "id": "L1-021",
+     "lab": "Lab 1",
+     "type": "mcq",
+     "q": "Which is the entry-level instance used for Azure in the lab comparison?",
+     "options": [
+      "B1s",
+      "t3.micro",
+      "e2-micro",
+      "Basic Droplet"
+     ],
+     "answer": 0,
+     "explain": "AWS = t3.micro، Azure = B1s، GCP = e2-micro، DigitalOcean = Basic Droplet (1GB)."
+    },
+    {
+     "id": "L1-022",
+     "lab": "Lab 1",
+     "type": "mcq",
+     "q": "Which entry instance has 1 vCPU (burstable) and 1 GiB RAM?",
+     "options": [
+      "Azure B1s",
+      "AWS t3.micro",
+      "GCP e2-micro",
+      "None of them have 1 GiB"
+     ],
+     "answer": 0,
+     "explain": "Azure B1s: 1 vCPU (burstable) و1 GiB. أما t3.micro و e2-micro فكل منهما 2 vCPU و1 GiB."
+    },
+    {
+     "id": "L1-023",
+     "lab": "Lab 1",
+     "type": "mcq",
+     "q": "How many vCPUs does the AWS t3.micro entry instance have?",
+     "options": [
+      "2 (burstable)",
+      "1 (shared)",
+      "4",
+      "8"
+     ],
+     "answer": 0,
+     "explain": "t3.micro: 2 vCPU (burstable) و1 GiB RAM، مناسب لأعمال التطوير والاختبار العامة."
+    },
+    {
+     "id": "L1-024",
+     "lab": "Lab 1",
+     "type": "mcq",
+     "q": "What does \"burstable\" mean for entry-level instances?",
+     "options": [
+      "Normal CPU usage is capped low, with short bursts to full speed allowed",
+      "The CPU always runs at full speed",
+      "The instance can be reclaimed at any time",
+      "The instance has a GPU"
+     ],
+     "answer": 0,
+     "explain": "Burstable: الاستخدام الطبيعي للمعالج محدود بنسبة منخفضة، مع السماح بدفعات قصيرة للسرعة الكاملة. ممتاز لـ VM مختبر، وليس للحمل الثقيل المستمر."
+    },
+    {
+     "id": "L1-025",
+     "lab": "Lab 1",
+     "type": "mcq",
+     "q": "Burstable entry instances are ideal for:",
+     "options": [
+      "A lab VM, not sustained heavy load",
+      "Heavy sustained production load",
+      "Machine learning training",
+      "Large data warehouses"
+     ],
+     "answer": 0,
+     "explain": "كل الأربعة burstable، مثالية لـ VM مختبر وغير مناسبة للحمل الثقيل المستمر."
+    },
+    {
+     "id": "L1-026",
+     "lab": "Lab 1",
+     "type": "mcq",
+     "q": "Which provider had the lowest approximate on-demand hourly price for its entry instance in the lab table?",
+     "options": [
+      "GCP e2-micro (~$0.0084/hr)",
+      "AWS t3.micro (~$0.0104/hr)",
+      "Azure B1s (~$0.0104/hr)",
+      "They are all exactly equal"
+     ],
+     "answer": 0,
+     "explain": "GCP ~$0.0084/hr (~$6.11/mo)، AWS و Azure ~$0.0104/hr (~$7.59/mo). DigitalOcean سعره ثابت $6.00 شهرياً (ليس بالساعة)."
+    },
+    {
+     "id": "L1-027",
+     "lab": "Lab 1",
+     "type": "mcq",
+     "q": "What is the price of the DigitalOcean Basic Droplet (1GB) in the lab table?",
+     "options": [
+      "Flat $6.00/mo",
+      "~$7.59/mo",
+      "~$6.11/mo",
+      "Free forever"
+     ],
+     "answer": 0,
+     "explain": "DigitalOcean: سعر ثابت $6.00 بالشهر، ولا يوجد Free Tier دائم (رصيد ترويجي فقط)."
+    },
+    {
+     "id": "L1-028",
+     "lab": "Lab 1",
+     "type": "mcq",
+     "q": "Which provider offers 1 e2-micro instance per month as Always Free (select US regions) plus $300 credit for 90 days?",
+     "options": [
+      "Google Cloud",
+      "AWS",
+      "Azure",
+      "DigitalOcean"
+     ],
+     "answer": 0,
+     "explain": "GCP: e2-micro مجاني دائماً (Always Free) في مناطق أمريكية محددة + رصيد $300 لمدة 90 يوماً."
+    },
+    {
+     "id": "L1-029",
+     "lab": "Lab 1",
+     "type": "mcq",
+     "q": "What is Azure's free tier offer in the lab table?",
+     "options": [
+      "750 hrs/mo of B1s for 12 months + $200 credit (30 days)",
+      "1 e2-micro Always Free + $300 credit (90 days)",
+      "750 hrs/mo of t2/t3.micro for 12 months only",
+      "No free tier"
+     ],
+     "answer": 0,
+     "explain": "Azure: 750 ساعة/شهر من B1s لمدة 12 شهراً + رصيد $200 لمدة 30 يوماً."
+    },
+    {
+     "id": "L1-030",
+     "lab": "Lab 1",
+     "type": "mcq",
+     "q": "What is AWS's free tier offer in the lab table?",
+     "options": [
+      "750 hrs/mo of t2/t3.micro for 12 months",
+      "Always Free e2-micro",
+      "$300 credit for 90 days",
+      "Promotional credit only"
+     ],
+     "answer": 0,
+     "explain": "AWS: 750 ساعة/شهر من t2/t3.micro لمدة 12 شهراً."
+    },
+    {
+     "id": "L1-031",
+     "lab": "Lab 1",
+     "type": "mcq",
+     "q": "Which provider has no perpetual free tier (promotional credit only)?",
+     "options": [
+      "DigitalOcean",
+      "Google Cloud",
+      "AWS",
+      "Azure"
+     ],
+     "answer": 0,
+     "explain": "DigitalOcean ليس لديه Free Tier دائم، فقط رصيد ترويجي يختلف."
+    },
+    {
+     "id": "L1-032",
+     "lab": "Lab 1",
+     "type": "mcq",
+     "q": "Which pricing model is pay per hour (or second) of actual use, with no commitment and the highest per-hour price?",
+     "options": [
+      "On-Demand",
+      "Reserved / Committed",
+      "Spot",
+      "Free Tier"
+     ],
+     "answer": 0,
+     "explain": "On-Demand: تدفع حسب الاستخدام الفعلي بالساعة أو الثانية، بدون التزام، وهو الأعلى سعراً بالساعة."
+    },
+    {
+     "id": "L1-033",
+     "lab": "Lab 1",
+     "type": "mcq",
+     "q": "With Reserved / Committed pricing you:",
+     "options": [
+      "Commit to 1 or 3 years upfront for a large discount (30–60% typical)",
+      "Bid for unused capacity at up to 90% off",
+      "Pay per second with no commitment",
+      "Get a fixed $6/mo price"
+     ],
+     "answer": 0,
+     "explain": "Reserved: التزام سنة أو 3 سنوات مقدماً مقابل خصم كبير (30–60% عادةً)."
+    },
+    {
+     "id": "L1-034",
+     "lab": "Lab 1",
+     "type": "mcq",
+     "q": "What is the main risk of Spot instances?",
+     "options": [
+      "They can be reclaimed by the provider with little notice",
+      "They require a 3-year commitment",
+      "They have the highest per-hour price",
+      "They are not available on any provider"
+     ],
+     "answer": 0,
+     "explain": "Spot: سعة غير مستخدمة بخصم يصل إلى 90%، لكن المزوّد يستطيع استرجاعها بإشعار قصير."
+    },
+    {
+     "id": "L1-035",
+     "lab": "Lab 1",
+     "type": "mcq",
+     "q": "What is the typical maximum discount of Spot pricing mentioned in the lab?",
+     "options": [
+      "Up to 90% off",
+      "30–60%",
+      "10%",
+      "No discount"
+     ],
+     "answer": 0,
+     "explain": "Spot يصل خصمه إلى 90%، أما Reserved فخصمه عادة 30–60%."
+    },
+    {
+     "id": "L1-036",
+     "lab": "Lab 1",
+     "type": "scenario",
+     "q": "Which is most appropriate for a batch job that is fault-tolerant and can be interrupted?",
+     "options": [
+      "Spot",
+      "On-Demand",
+      "Reserved / Committed (3 years)",
+      "A bigger dedicated server"
+     ],
+     "answer": 0,
+     "explain": "الأعمال الدفعية (Batch) المتحملة للأعطال والقابلة للمقاطعة هي الاستخدام المثالي لـ Spot."
+    },
+    {
+     "id": "L1-037",
+     "lab": "Lab 1",
+     "type": "scenario",
+     "q": "Which is most appropriate for a steady, predictable production workload that will run for years?",
+     "options": [
+      "Reserved / Committed",
+      "Spot",
+      "On-Demand",
+      "Free tier only"
+     ],
+     "answer": 0,
+     "explain": "الحمل الإنتاجي الثابت والمتوقع يناسبه Reserved/Committed للحصول على خصم 30–60%."
+    },
+    {
+     "id": "L1-038",
+     "lab": "Lab 1",
+     "type": "scenario",
+     "q": "Which is most appropriate for a short-lived lab or an unpredictable testing workload?",
+     "options": [
+      "On-Demand",
+      "Reserved for 3 years",
+      "Spot for production databases",
+      "Reserved for 1 year"
+     ],
+     "answer": 0,
+     "explain": "On-Demand يناسب المختبرات قصيرة العمر والأحمال غير المتوقعة والاختبار، لأنه بلا التزام."
+    },
+    {
+     "id": "L1-039",
+     "lab": "Lab 1",
+     "type": "scenario",
+     "q": "Which is most appropriate for a personal project with zero budget that should stay free over time?",
+     "options": [
+      "GCP e2-micro (Always Free in select US regions)",
+      "DigitalOcean Basic Droplet",
+      "Azure B1s after the 12 months",
+      "AWS Spot instance"
+     ],
+     "answer": 0,
+     "explain": "عرض GCP هو الوحيد الموصوف بأنه Always Free (مجاني دائماً) في مناطق أمريكية محددة، بينما عروض AWS و Azure لمدة 12 شهراً، و DigitalOcean بلا Free Tier دائم."
+    },
+    {
+     "id": "L1-040",
+     "lab": "Lab 1",
+     "type": "tf",
+     "q": "All major cloud consoles share the same anatomy: a region/project selector, service navigation, and a billing view.",
+     "answer": true,
+     "explain": "صحيح. هذه خلاصة المختبر: المفردات تتغير لكن الشكل واحد؛ إذا عرفت واجهة واحدة يكفي أن تتعلم الأسماء الجديدة."
+    },
+    {
+     "id": "L1-041",
+     "lab": "Lab 1",
+     "type": "tf",
+     "q": "Spot instances are guaranteed to keep running until you stop them.",
+     "answer": false,
+     "explain": "خطأ. الـ Spot يمكن أن يسترجعه المزوّد بإشعار قصير، لذلك يناسب الأعمال القابلة للمقاطعة فقط."
+    },
+    {
+     "id": "L1-042",
+     "lab": "Lab 1",
+     "type": "tf",
+     "q": "The prices shown in the lab are live quotes that do not change, so there is no need to check the provider's page.",
+     "answer": false,
+     "explain": "خطأ. الأسعار تتغير كثيراً وتختلف حسب المنطقة، هي أرقام مرجعية فقط، ويجب التأكد من صفحة الأسعار الرسمية قبل أي قرار."
+    },
+    {
+     "id": "L1-043",
+     "lab": "Lab 1",
+     "type": "tf",
+     "q": "Azure's entry instance B1s has 2 vCPUs.",
+     "answer": false,
+     "explain": "خطأ. B1s لديه 1 vCPU (burstable) و1 GiB. الذي لديه 2 vCPU هما t3.micro و e2-micro."
+    },
+    {
+     "id": "L1-044",
+     "lab": "Lab 1",
+     "type": "tf",
+     "q": "Entry-level VMs of the four providers converge on roughly 1–2 vCPU / 1 GB, priced within a dollar or two of each other.",
+     "answer": true,
+     "explain": "صحيح. هذه جزء من خلاصة Lab 1."
+    },
+    {
+     "id": "L1-045",
+     "lab": "Lab 1",
+     "type": "tf",
+     "q": "In Google Cloud, Billing is prominently separated from resources, and GCP is known for a comparatively simple pricing calculator.",
+     "answer": true,
+     "explain": "صحيح. هذا ما ذكره المختبر عن Billing في GCP."
+    },
+    {
+     "id": "L1-046",
+     "lab": "Lab 1",
+     "type": "tf",
+     "q": "Reserved / Committed pricing typically gives a 30–60% discount in exchange for a 1- or 3-year commitment.",
+     "answer": true,
+     "explain": "صحيح."
+    },
+    {
+     "id": "L1-047",
+     "lab": "Lab 1",
+     "type": "tf",
+     "q": "Microsoft Entra ID is the billing service in Azure.",
+     "answer": false,
+     "explain": "خطأ. Microsoft Entra ID هو خدمة الهوية والصلاحيات في Azure، أما الفوترة فهي Cost Management."
+    },
+    {
+     "id": "L1-048",
+     "lab": "Lab 1",
+     "type": "tf",
+     "q": "The AWS Free Tier gives 750 hours per month of t2/t3.micro for 12 months.",
+     "answer": true,
+     "explain": "صحيح."
+    },
+    {
+     "id": "L1-049",
+     "lab": "Lab 1",
+     "type": "order",
+     "q": "Order the pricing models from the highest per-hour price to the biggest discount.",
+     "steps": [
+      "On-Demand (highest per-hour price, no commitment)",
+      "Reserved / Committed (30–60% discount)",
+      "Spot (up to 90% off)"
+     ],
+     "explain": "On-Demand الأغلى بالساعة، ثم Reserved بخصم 30–60%، ثم Spot بخصم يصل إلى 90%."
+    },
+    {
+     "id": "L1-050",
+     "lab": "Lab 1",
+     "type": "order",
+     "q": "Order the entry instances by approximate monthly price, from cheapest to most expensive.",
+     "steps": [
+      "DigitalOcean Basic Droplet — flat $6.00/mo",
+      "GCP e2-micro — ~$6.11/mo",
+      "AWS t3.micro — ~$7.59/mo"
+     ],
+     "explain": "DigitalOcean $6.00، ثم GCP ~$6.11، ثم AWS (و Azure بنفس السعر) ~$7.59."
+    },
+    {
+     "id": "L1-051",
+     "lab": "Lab 1",
+     "type": "order",
+     "q": "Order the follow-up task to do when connectivity returns.",
+     "steps": [
+      "Log into one provider's free-tier account",
+      "Locate the four sections: Compute, Storage, Networking, Billing",
+      "Take one screenshot of each section",
+      "Add the screenshots to your lab notebook"
+     ],
+     "explain": "المطلوب: الدخول لحساب Free Tier، تحديد الأقسام الأربعة، أخذ لقطة شاشة لكل قسم، ووضعها في دفتر المختبر."
+    },
+    {
+     "id": "L1-052",
+     "lab": "Lab 1",
+     "type": "compare",
+     "q": "Compare On-Demand and Spot pricing.",
+     "a": "On-Demand",
+     "b": "Spot",
+     "rows": [
+      {
+       "c": "Price",
+       "a": "Highest per-hour price",
+       "b": "Steep discount, up to 90% off"
+      },
+      {
+       "c": "Reliability",
+       "a": "No commitment; runs until you stop it",
+       "b": "Can be reclaimed with little notice"
+      },
+      {
+       "c": "Use it for",
+       "a": "Short-lived labs, unpredictable workloads, testing",
+       "b": "Batch jobs, fault-tolerant or interruptible workloads"
+      }
+     ],
+     "model": "On-Demand: pay per hour/second of actual use with no commitment; it has the highest per-hour price. Good for short labs, unpredictable workloads and testing. Spot: uses the provider's unused capacity at up to 90% off, but it can be reclaimed with little notice, so it fits batch, fault-tolerant or interruptible jobs.",
+     "explain": "الفرق الجوهري: On-Demand مستقر وغالٍ، Spot رخيص جداً لكنه قد يُسحب منك."
+    },
+    {
+     "id": "L1-053",
+     "lab": "Lab 1",
+     "type": "compare",
+     "q": "Compare On-Demand and Reserved / Committed pricing.",
+     "a": "On-Demand",
+     "b": "Reserved / Committed",
+     "rows": [
+      {
+       "c": "Commitment",
+       "a": "No commitment",
+       "b": "1 or 3 years upfront"
+      },
+      {
+       "c": "Price",
+       "a": "Highest per-hour price",
+       "b": "Large discount (30–60% typical)"
+      },
+      {
+       "c": "Use it for",
+       "a": "Short-lived labs, unpredictable workloads, testing",
+       "b": "Steady, predictable production workloads"
+      }
+     ],
+     "model": "On-Demand has no commitment and the highest per-hour price; it suits short labs and unpredictable workloads. Reserved/Committed requires a 1- or 3-year commitment in exchange for a 30–60% discount; it suits steady, predictable production workloads.",
+     "explain": "الالتزام الزمني هو ما يمنحك خصم الـ Reserved."
+    },
+    {
+     "id": "L1-054",
+     "lab": "Lab 1",
+     "type": "compare",
+     "q": "Compare the AWS console and the Google Cloud console.",
+     "a": "AWS",
+     "b": "Google Cloud",
+     "rows": [
+      {
+       "c": "Organizing unit",
+       "a": "Account / Region",
+       "b": "Organization / Project"
+      },
+      {
+       "c": "Compute service",
+       "a": "EC2",
+       "b": "Compute Engine"
+      },
+      {
+       "c": "Object storage",
+       "a": "S3",
+       "b": "Cloud Storage"
+      },
+      {
+       "c": "Identity & access",
+       "a": "IAM",
+       "b": "Cloud IAM"
+      }
+     ],
+     "model": "Both consoles share the same anatomy. AWS organizes by Account/Region, uses EC2 for compute, S3 for object storage and IAM for identity. Google Cloud organizes everything in Projects (under an Organization), uses Compute Engine, Cloud Storage and Cloud IAM.",
+     "explain": "المفردات تختلف والشكل واحد."
+    },
+    {
+     "id": "L1-055",
+     "lab": "Lab 1",
+     "type": "compare",
+     "q": "Compare the Azure portal and the Google Cloud console.",
+     "a": "Azure",
+     "b": "Google Cloud",
+     "rows": [
+      {
+       "c": "Grouping of resources",
+       "a": "Resource Group",
+       "b": "Project"
+      },
+      {
+       "c": "Identity & access",
+       "a": "Microsoft Entra ID",
+       "b": "Cloud IAM"
+      },
+      {
+       "c": "Billing view",
+       "a": "Cost Management",
+       "b": "Billing"
+      },
+      {
+       "c": "Object storage",
+       "a": "Storage Account (Blob)",
+       "b": "Cloud Storage"
+      }
+     ],
+     "model": "Azure groups related resources in a Resource Group (under a Subscription), uses Microsoft Entra ID for identity and Cost Management for billing. Google Cloud puts everything in a Project (comparable to a Resource Group), uses Cloud IAM and a separate Billing section.",
+     "explain": "Resource Group في Azure يقابله Project في GCP."
+    },
+    {
+     "id": "L1-056",
+     "lab": "Lab 1",
+     "type": "compare",
+     "q": "Compare the free tier of AWS and Google Cloud.",
+     "a": "AWS",
+     "b": "Google Cloud",
+     "rows": [
+      {
+       "c": "Free instance",
+       "a": "750 hrs/mo of t2/t3.micro",
+       "b": "1 e2-micro instance per month"
+      },
+      {
+       "c": "Duration",
+       "a": "12 months",
+       "b": "Always Free (select US regions)"
+      },
+      {
+       "c": "On-demand price",
+       "a": "~$0.0104/hr (~$7.59/mo)",
+       "b": "~$0.0084/hr (~$6.11/mo)"
+      }
+     ],
+     "model": "AWS gives 750 hours/month of t2/t3.micro for 12 months; its t3.micro costs about $0.0104/hr. Google Cloud gives one e2-micro instance per month Always Free in select US regions plus $300 credit for 90 days; e2-micro costs about $0.0084/hr.",
+     "explain": "GCP مجاني دائماً (Always Free) بينما AWS لمدة 12 شهراً."
+    }
+   ]
+  },
+  {
+   "id": "lab2",
+   "title": "Lab 2",
+   "name": "Hosting Specs and Pricing",
+   "nameAr": "مواصفات الاستضافة والتسعير",
+   "questions": [
+    {
+     "id": "L2-001",
+     "lab": "Lab 2",
+     "type": "mcq",
+     "q": "In a hosting specification, what is a vCPU?",
+     "options": [
+      "A virtual processor core",
+      "The amount of working memory",
+      "The disk speed in operations per second",
+      "The outbound data transfer"
+     ],
+     "answer": 0,
+     "explain": "vCPU = نواة معالج افتراضية. زيادة الأنوية تساعد العمل المتوازي."
+    },
+    {
+     "id": "L2-002",
+     "lab": "Lab 2",
+     "type": "mcq",
+     "q": "An application is single-threaded. What limits it?",
+     "options": [
+      "One busy core; more cores will not help it much",
+      "The amount of outbound traffic",
+      "The OS license",
+      "The region"
+     ],
+     "answer": 0,
+     "explain": "حسب المختبر: الأنوية الإضافية تساعد العمل المتوازي، لكن نواة واحدة مشغولة تحدّ التطبيقات أحادية الخيط (single-threaded)."
+    },
+    {
+     "id": "L2-003",
+     "lab": "Lab 2",
+     "type": "mcq",
+     "q": "Which workloads are described as \"hungry\" for memory (RAM)?",
+     "options": [
+      "Databases and caches",
+      "Static web pages",
+      "DNS lookups",
+      "Backups"
+     ],
+     "answer": 0,
+     "explain": "قواعد البيانات والـ caches تحتاج ذاكرة كثيرة، ونفاد الذاكرة يسبب البطء."
+    },
+    {
+     "id": "L2-004",
+     "lab": "Lab 2",
+     "type": "mcq",
+     "q": "What happens when a server runs out of RAM?",
+     "options": [
+      "Slowdowns",
+      "The disk becomes faster",
+      "Egress becomes free",
+      "The region changes"
+     ],
+     "answer": 0,
+     "explain": "حسب المختبر: نفاد الذاكرة يسبب البطء (slowdowns)."
+    },
+    {
+     "id": "L2-005",
+     "lab": "Lab 2",
+     "type": "mcq",
+     "q": "In storage specs, what does IOPS mean?",
+     "options": [
+      "Operations per second of the disk",
+      "Instances per server",
+      "Internet outbound packets",
+      "Input/output price"
+     ],
+     "answer": 0,
+     "explain": "IOPS = عدد العمليات في الثانية للقرص. الأقراص الأسرع أغلى."
+    },
+    {
+     "id": "L2-006",
+     "lab": "Lab 2",
+     "type": "mcq",
+     "q": "Which part of the network is usually billed?",
+     "options": [
+      "Outbound data transfer (egress)",
+      "Inbound data transfer (ingress)",
+      "The private network inside the VM",
+      "The DNS name"
+     ],
+     "answer": 0,
+     "explain": "البيانات الخارجة من السحابة (egress) تُحاسب عادةً، أما الداخلة (ingress) فمجانية غالباً."
+    },
+    {
+     "id": "L2-007",
+     "lab": "Lab 2",
+     "type": "mcq",
+     "q": "What does the choice of Region and zone affect?",
+     "options": [
+      "Latency, price, and legal data residency",
+      "Only the color of the console",
+      "Only the OS license",
+      "Only the number of vCPUs"
+     ],
+     "answer": 0,
+     "explain": "المنطقة هي المكان الفعلي للخادم: تؤثر على زمن الاستجابة والسعر والإقامة القانونية للبيانات."
+    },
+    {
+     "id": "L2-008",
+     "lab": "Lab 2",
+     "type": "mcq",
+     "q": "Which OS is usually cheaper on cloud VMs?",
+     "options": [
+      "Linux",
+      "Windows",
+      "Windows with SQL Server",
+      "They are always the same price"
+     ],
+     "answer": 0,
+     "explain": "Linux أرخص عادةً، أما تراخيص Windows أو SQL Server فتضيف على السعر بالساعة."
+    },
+    {
+     "id": "L2-009",
+     "lab": "Lab 2",
+     "type": "mcq",
+     "q": "Which instance family is good for web servers, small databases, and dev/test?",
+     "options": [
+      "General purpose",
+      "Compute optimized",
+      "Memory optimized",
+      "GPU / accelerated"
+     ],
+     "answer": 0,
+     "explain": "General purpose: خوادم الويب وقواعد البيانات الصغيرة وبيئات التطوير والاختبار."
+    },
+    {
+     "id": "L2-010",
+     "lab": "Lab 2",
+     "type": "mcq",
+     "q": "Which instance family is good for batch processing, encoding, and gaming servers?",
+     "options": [
+      "Compute optimized",
+      "Memory optimized",
+      "Storage optimized",
+      "General purpose"
+     ],
+     "answer": 0,
+     "explain": "Compute optimized: المعالجة الدفعية، الترميز (encoding)، وخوادم الألعاب."
+    },
+    {
+     "id": "L2-011",
+     "lab": "Lab 2",
+     "type": "mcq",
+     "q": "Which instance family is good for in-memory caches, large databases, and analytics?",
+     "options": [
+      "Memory optimized",
+      "Compute optimized",
+      "Storage optimized",
+      "GPU / accelerated"
+     ],
+     "answer": 0,
+     "explain": "Memory optimized: الـ caches داخل الذاكرة، قواعد البيانات الكبيرة، والتحليلات."
+    },
+    {
+     "id": "L2-012",
+     "lab": "Lab 2",
+     "type": "mcq",
+     "q": "Which instance family is good for high-IOPS databases and data warehouses?",
+     "options": [
+      "Storage optimized",
+      "Memory optimized",
+      "Compute optimized",
+      "General purpose"
+     ],
+     "answer": 0,
+     "explain": "Storage optimized: قواعد بيانات تحتاج IOPS عالية ومستودعات البيانات."
+    },
+    {
+     "id": "L2-013",
+     "lab": "Lab 2",
+     "type": "mcq",
+     "q": "Which instance family is good for machine learning and rendering?",
+     "options": [
+      "GPU / accelerated",
+      "General purpose",
+      "Storage optimized",
+      "Memory optimized"
+     ],
+     "answer": 0,
+     "explain": "GPU / accelerated: تعلم الآلة والـ rendering."
+    },
+    {
+     "id": "L2-014",
+     "lab": "Lab 2",
+     "type": "mcq",
+     "q": "Which AWS series letter matches the Memory optimized family?",
+     "options": [
+      "R",
+      "C",
+      "T",
+      "P"
+     ],
+     "answer": 0,
+     "explain": "Memory optimized: AWS = R، Azure = E، Google Cloud = M2."
+    },
+    {
+     "id": "L2-015",
+     "lab": "Lab 2",
+     "type": "mcq",
+     "q": "Which Azure series letter matches the Compute optimized family?",
+     "options": [
+      "F",
+      "E",
+      "L",
+      "N"
+     ],
+     "answer": 0,
+     "explain": "Compute optimized: AWS = C، Azure = F، Google Cloud = C2."
+    },
+    {
+     "id": "L2-016",
+     "lab": "Lab 2",
+     "type": "mcq",
+     "q": "Which series letters match the General purpose family on AWS?",
+     "options": [
+      "M, T",
+      "R",
+      "I, D",
+      "P, G"
+     ],
+     "answer": 0,
+     "explain": "General purpose: AWS = M, T، Azure = D, B، Google Cloud = E2, N2."
+    },
+    {
+     "id": "L2-017",
+     "lab": "Lab 2",
+     "type": "mcq",
+     "q": "Which Google Cloud series match the GPU / accelerated family?",
+     "options": [
+      "A2, G2",
+      "E2, N2",
+      "Z3",
+      "M2"
+     ],
+     "answer": 0,
+     "explain": "GPU: AWS = P, G، Azure = N، Google Cloud = A2, G2."
+    },
+    {
+     "id": "L2-018",
+     "lab": "Lab 2",
+     "type": "mcq",
+     "q": "Which Azure series letter matches the Storage optimized family?",
+     "options": [
+      "L",
+      "D",
+      "F",
+      "E"
+     ],
+     "answer": 0,
+     "explain": "Storage optimized: AWS = I, D، Azure = L، Google Cloud = Z3."
+    },
+    {
+     "id": "L2-019",
+     "lab": "Lab 2",
+     "type": "mcq",
+     "q": "What are the requirements of the student portal scenario in Lab 2?",
+     "options": [
+      "2 vCPU, 4 GB RAM, 50 GB SSD, 500 GB outbound/month, Linux, 730 h",
+      "1 vCPU, 1 GB RAM, 20 GB HDD, Windows, 100 h",
+      "4 vCPU, 16 GB RAM, 1 TB SSD, Windows",
+      "2 vCPU, 8 GB RAM, 500 GB SSD, 50 GB outbound"
+     ],
+     "answer": 0,
+     "explain": "سيناريو بوابة الطلاب: 2 vCPU، 4 GB ذاكرة، 50 GB SSD، 500 GB بيانات خارجة شهرياً، Linux، 730 ساعة (24/7)."
+    },
+    {
+     "id": "L2-020",
+     "lab": "Lab 2",
+     "type": "mcq",
+     "q": "Why does the scenario use 730 hours?",
+     "options": [
+      "The server runs 24/7 for a whole month",
+      "It is the free-tier limit",
+      "It is the length of a lab session",
+      "It is a 1-year commitment"
+     ],
+     "answer": 0,
+     "explain": "730 ساعة تقريباً = شهر كامل تشغيل 24/7."
+    },
+    {
+     "id": "L2-021",
+     "lab": "Lab 2",
+     "type": "mcq",
+     "q": "Which region rule must you follow in the Lab 2 task?",
+     "options": [
+      "Pick one region close to Iraq's users and use the same region logic on all three providers",
+      "Pick the cheapest region in the world on each provider",
+      "Pick a different random region per provider",
+      "Region does not matter"
+     ],
+     "answer": 0,
+     "explain": "القاعدة: منطقة واحدة قريبة من مستخدمي العراق، وبنفس المنطق على المزوّدين الثلاثة حتى تكون المقارنة عادلة."
+    },
+    {
+     "id": "L2-022",
+     "lab": "Lab 2",
+     "type": "mcq",
+     "q": "Which instance should you choose in the pricing task?",
+     "options": [
+      "The cheapest instance that still meets the requirement",
+      "The biggest instance available",
+      "Any GPU instance",
+      "The instance with the most storage"
+     ],
+     "answer": 0,
+     "explain": "اختر أرخص نوع يحقق المتطلبات، وليس الأكبر."
+    },
+    {
+     "id": "L2-023",
+     "lab": "Lab 2",
+     "type": "mcq",
+     "q": "Which pricing should you use for the main comparison table?",
+     "options": [
+      "On-demand pricing, and note any 1-year commitment discount",
+      "Spot pricing only",
+      "3-year reserved pricing only",
+      "Free tier only"
+     ],
+     "answer": 0,
+     "explain": "الجدول الرئيسي بتسعير On-demand، مع ملاحظة خصم الالتزام لسنة واحدة."
+    },
+    {
+     "id": "L2-024",
+     "lab": "Lab 2",
+     "type": "mcq",
+     "q": "What is the official AWS pricing calculator address used in the lab?",
+     "options": [
+      "calculator.aws",
+      "azure.microsoft.com/pricing/calculator",
+      "cloud.google.com/products/calculator",
+      "aws.com/free"
+     ],
+     "answer": 0,
+     "explain": "AWS: calculator.aws، Azure: azure.microsoft.com/pricing/calculator، Google Cloud: cloud.google.com/products/calculator."
+    },
+    {
+     "id": "L2-025",
+     "lab": "Lab 2",
+     "type": "mcq",
+     "q": "In the Google Cloud pricing calculator, which service do you add?",
+     "options": [
+      "Compute Engine",
+      "EC2 instance",
+      "Virtual Machines",
+      "Cloud Shell"
+     ],
+     "answer": 0,
+     "explain": "الخدمة في كل حاسبة: AWS = EC2 instance، Azure = Virtual Machines، Google Cloud = Compute Engine."
+    },
+    {
+     "id": "L2-026",
+     "lab": "Lab 2",
+     "type": "mcq",
+     "q": "In the Azure pricing calculator, which service do you add?",
+     "options": [
+      "Virtual Machines",
+      "Compute Engine",
+      "EC2 instance",
+      "Storage Account"
+     ],
+     "answer": 0,
+     "explain": "في Azure تضيف خدمة Virtual Machines."
+    },
+    {
+     "id": "L2-027",
+     "lab": "Lab 2",
+     "type": "mcq",
+     "q": "A forgotten VM or disk keeps billing until it is deleted. Which hidden cost is this?",
+     "options": [
+      "Idle resources",
+      "Data egress",
+      "Support plans",
+      "Licenses"
+     ],
+     "answer": 0,
+     "explain": "Idle resources: أي VM أو قرص منسي يستمر بالفوترة حتى تحذفه."
+    },
+    {
+     "id": "L2-028",
+     "lab": "Lab 2",
+     "type": "mcq",
+     "q": "How is a load balancer billed?",
+     "options": [
+      "Per hour plus per data processed",
+      "Only once at creation",
+      "It is always free",
+      "Per vCPU only"
+     ],
+     "answer": 0,
+     "explain": "الـ Load balancer يُحاسب بالساعة إضافة إلى كمية البيانات المعالجة."
+    },
+    {
+     "id": "L2-029",
+     "lab": "Lab 2",
+     "type": "mcq",
+     "q": "How are business-grade support plans often priced?",
+     "options": [
+      "As a percentage of spend",
+      "Free with every account",
+      "Per GB of storage",
+      "Per public IP"
+     ],
+     "answer": 0,
+     "explain": "خطط الدعم للشركات غالباً نسبة مئوية من إجمالي الإنفاق."
+    },
+    {
+     "id": "L2-030",
+     "lab": "Lab 2",
+     "type": "mcq",
+     "q": "How do you compute \"Total per year\" in the comparison table?",
+     "options": [
+      "Total per month × 12",
+      "Total per month × 730",
+      "Hourly price × 12",
+      "Total per month ÷ 12"
+     ],
+     "answer": 0,
+     "explain": "الإجمالي السنوي = الإجمالي الشهري × 12."
+    },
+    {
+     "id": "L2-031",
+     "lab": "Lab 2",
+     "type": "mcq",
+     "q": "Why must you note the date you took the prices?",
+     "options": [
+      "Prices change often, so you must always cite the date",
+      "Calculators only work on certain dates",
+      "It is required to get the free tier",
+      "The date changes the region"
+     ],
+     "answer": 0,
+     "explain": "الأسعار تتغير كثيراً، لذلك يجب دائماً ذكر تاريخ أخذها."
+    },
+    {
+     "id": "L2-032",
+     "lab": "Lab 2",
+     "type": "mcq",
+     "q": "\"ISO 27001, SOC 2, or similar audits published?\" belongs to which security check?",
+     "options": [
+      "Certifications",
+      "Encryption",
+      "Availability (SLA)",
+      "Backup and exit"
+     ],
+     "answer": 0,
+     "explain": "هذا سؤال الشهادات (Certifications)."
+    },
+    {
+     "id": "L2-033",
+     "lab": "Lab 2",
+     "type": "mcq",
+     "q": "\"MFA, roles, and least privilege available out of the box?\" belongs to which security check?",
+     "options": [
+      "Identity and access",
+      "Region and residency",
+      "Certifications",
+      "Backup and exit"
+     ],
+     "answer": 0,
+     "explain": "هذا سؤال الهوية والصلاحيات (Identity and access)."
+    },
+    {
+     "id": "L2-034",
+     "lab": "Lab 2",
+     "type": "mcq",
+     "q": "\"What uptime percentage is promised, and what is the remedy?\" belongs to which check?",
+     "options": [
+      "Availability (SLA)",
+      "Encryption",
+      "Region and residency",
+      "Certifications"
+     ],
+     "answer": 0,
+     "explain": "هذا سؤال التوفّر (Availability / SLA)."
+    },
+    {
+     "id": "L2-035",
+     "lab": "Lab 2",
+     "type": "mcq",
+     "q": "\"How easy and how costly is it to back up and leave?\" belongs to which check?",
+     "options": [
+      "Backup and exit",
+      "Identity and access",
+      "Encryption",
+      "Availability (SLA)"
+     ],
+     "answer": 0,
+     "explain": "هذا سؤال النسخ الاحتياطي والخروج (Backup and exit)."
+    },
+    {
+     "id": "L2-036",
+     "lab": "Lab 2",
+     "type": "mcq",
+     "q": "\"Is data encrypted at rest and in transit by default?\" belongs to which check?",
+     "options": [
+      "Encryption",
+      "Certifications",
+      "Identity and access",
+      "Region and residency"
+     ],
+     "answer": 0,
+     "explain": "هذا سؤال التشفير (Encryption)."
+    },
+    {
+     "id": "L2-037",
+     "lab": "Lab 2",
+     "type": "scenario",
+     "q": "The portal must keep student data inside an allowed location by law. Which check is most appropriate?",
+     "options": [
+      "Region and residency",
+      "Support plans",
+      "Load balancer",
+      "Spot pricing"
+     ],
+     "answer": 0,
+     "explain": "Region and residency: أين ستكون البيانات فعلياً، وهل هذا مسموح؟"
+    },
+    {
+     "id": "L2-038",
+     "lab": "Lab 2",
+     "type": "mcq",
+     "q": "What does the Lab 2 deliverable include?",
+     "options": [
+      "One comparison table (monthly and yearly cost) for the same workload on 3 providers, a 5-line recommendation with security justification, and the date of the prices",
+      "Screenshots of four console sections",
+      "A Dockerfile",
+      "An exported OVF file"
+     ],
+     "answer": 0,
+     "explain": "المطلوب: جدول مقارنة شهري وسنوي لنفس الحمل على 3 مزودين + توصية من 5 أسطر بمبرر أمني + تاريخ أخذ الأسعار."
+    },
+    {
+     "id": "L2-039",
+     "lab": "Lab 2",
+     "type": "mcq",
+     "q": "How many security reasons must the recommendation name at least?",
+     "options": [
+      "Two",
+      "One",
+      "Five",
+      "None"
+     ],
+     "answer": 0,
+     "explain": "التوصية من 5 أسطر وتذكر على الأقل سببين أمنيين."
+    },
+    {
+     "id": "L2-040",
+     "lab": "Lab 2",
+     "type": "scenario",
+     "q": "Which family is most appropriate for a video-encoding server?",
+     "options": [
+      "Compute optimized (AWS C / Azure F / GCP C2)",
+      "Memory optimized (AWS R)",
+      "Storage optimized (Azure L)",
+      "General purpose (AWS T)"
+     ],
+     "answer": 0,
+     "explain": "الترميز (encoding) عمل حسابي، يناسبه Compute optimized."
+    },
+    {
+     "id": "L2-041",
+     "lab": "Lab 2",
+     "type": "scenario",
+     "q": "Which family is most appropriate for an in-memory cache?",
+     "options": [
+      "Memory optimized (AWS R / Azure E / GCP M2)",
+      "Compute optimized (AWS C)",
+      "GPU (AWS P)",
+      "Storage optimized (GCP Z3)"
+     ],
+     "answer": 0,
+     "explain": "الـ cache داخل الذاكرة يناسبه Memory optimized."
+    },
+    {
+     "id": "L2-042",
+     "lab": "Lab 2",
+     "type": "scenario",
+     "q": "Which family is most appropriate for training a machine-learning model?",
+     "options": [
+      "GPU / accelerated (AWS P, G / Azure N / GCP A2, G2)",
+      "General purpose (Azure B)",
+      "Storage optimized (AWS I)",
+      "Memory optimized (Azure E)"
+     ],
+     "answer": 0,
+     "explain": "تعلم الآلة يناسبه GPU / accelerated."
+    },
+    {
+     "id": "L2-043",
+     "lab": "Lab 2",
+     "type": "tf",
+     "q": "Burstable instances (such as AWS T or Azure B) are cheap but throttle under sustained load.",
+     "answer": true,
+     "explain": "صحيح. أما الأنوية المخصصة (dedicated cores) فأغلى لكن أداءها ثابت ومتوقع."
+    },
+    {
+     "id": "L2-044",
+     "lab": "Lab 2",
+     "type": "tf",
+     "q": "Inbound traffic (ingress) is usually billed, while outbound (egress) is free.",
+     "answer": false,
+     "explain": "خطأ. العكس: البيانات الخارجة (egress) تُحاسب، والداخلة (ingress) مجانية عادةً."
+    },
+    {
+     "id": "L2-045",
+     "lab": "Lab 2",
+     "type": "tf",
+     "q": "Every snapshot and backup consumes billed storage.",
+     "answer": true,
+     "explain": "صحيح. هذه من التكاليف المخفية."
+    },
+    {
+     "id": "L2-046",
+     "lab": "Lab 2",
+     "type": "tf",
+     "q": "The cheapest offer is always the best choice.",
+     "answer": false,
+     "explain": "خطأ. الأرخص ليس دائماً الأفضل؛ يجب تقييم العرض أمنياً (المنطقة، التشفير، الصلاحيات، SLA، الشهادات، الخروج)."
+    },
+    {
+     "id": "L2-047",
+     "lab": "Lab 2",
+     "type": "tf",
+     "q": "Some providers charge for static or in-use public IP addresses.",
+     "answer": true,
+     "explain": "صحيح. عناوين IP العامة من التكاليف المخفية."
+    },
+    {
+     "id": "L2-048",
+     "lab": "Lab 2",
+     "type": "tf",
+     "q": "Windows or SQL Server licenses add to the hourly price of a VM.",
+     "answer": true,
+     "explain": "صحيح. Linux عادةً أرخص."
+    },
+    {
+     "id": "L2-049",
+     "lab": "Lab 2",
+     "type": "tf",
+     "q": "Monitoring and logs never add cost, because log ingestion is always free.",
+     "answer": false,
+     "explain": "خطأ. استيعاب السجلات وحفظها يضيف تكلفة بسرعة."
+    },
+    {
+     "id": "L2-050",
+     "lab": "Lab 2",
+     "type": "tf",
+     "q": "In Lab 2 you should choose the biggest instance to be safe.",
+     "answer": false,
+     "explain": "خطأ. القاعدة: اختر أرخص نوع يحقق المتطلبات، وليس الأكبر."
+    },
+    {
+     "id": "L2-051",
+     "lab": "Lab 2",
+     "type": "tf",
+     "q": "Series letters such as R, C, or M2 are examples, and instance names evolve over time.",
+     "answer": true,
+     "explain": "صحيح. المختبر ذكر أن الحروف أمثلة والأسماء تتغير."
+    },
+    {
+     "id": "L2-052",
+     "lab": "Lab 2",
+     "type": "order",
+     "q": "Order the steps for pricing the portal in an official calculator.",
+     "steps": [
+      "Open the calculator and add the compute service",
+      "Select the region",
+      "Choose the instance that matches 2 vCPU / 4 GB",
+      "Add 50 GB SSD storage",
+      "Add 500 GB outbound data transfer",
+      "Record the monthly total and the date"
+     ],
+     "explain": "الخطوات الست كما في المختبر: الخدمة ← المنطقة ← نوع الخادم ← التخزين ← نقل البيانات ← تسجيل الإجمالي والتاريخ."
+    },
+    {
+     "id": "L2-053",
+     "lab": "Lab 2",
+     "type": "order",
+     "q": "Order the Lab 2 workflow from start to finish.",
+     "steps": [
+      "Read the hosting specification (vCPU, memory, storage, network, region)",
+      "Match the workload to an instance family",
+      "Price it with the official calculators of three providers",
+      "Check for hidden costs that raise the bill",
+      "Judge each offer on security and compliance",
+      "Write the 5-line recommendation"
+     ],
+     "explain": "اقرأ المواصفات، طابقها مع العائلة، سعّر بالحاسبات، راجع التكاليف المخفية، قيّم الأمان، ثم اكتب التوصية."
+    },
+    {
+     "id": "L2-054",
+     "lab": "Lab 2",
+     "type": "order",
+     "q": "Order these entry rows of the Lab 2 comparison table as they appear (top to bottom).",
+     "steps": [
+      "Region chosen",
+      "Instance name",
+      "vCPU / RAM",
+      "Compute per month",
+      "Storage per month",
+      "Data transfer per month",
+      "Total per month",
+      "Total per year (×12)"
+     ],
+     "explain": "ترتيب صفوف الجدول: المنطقة، اسم النوع، vCPU/RAM، الحوسبة، التخزين، نقل البيانات، الإجمالي الشهري، الإجمالي السنوي."
+    },
+    {
+     "id": "L2-055",
+     "lab": "Lab 2",
+     "type": "compare",
+     "q": "Compare burstable instances and dedicated cores.",
+     "a": "Burstable (AWS T, Azure B)",
+     "b": "Dedicated cores",
+     "rows": [
+      {
+       "c": "Cost",
+       "a": "Cheap",
+       "b": "Cost more"
+      },
+      {
+       "c": "Under sustained load",
+       "a": "Throttle (slow down)",
+       "b": "Stay predictable"
+      }
+     ],
+     "model": "Burstable instances such as AWS T or Azure B are cheap, but they throttle under sustained load. Dedicated cores cost more, but their performance stays predictable.",
+     "explain": "اختر Burstable للمختبرات والأحمال الخفيفة، و Dedicated للأحمال الثابتة الثقيلة."
+    },
+    {
+     "id": "L2-056",
+     "lab": "Lab 2",
+     "type": "compare",
+     "q": "Compare the General purpose and Memory optimized instance families.",
+     "a": "General purpose",
+     "b": "Memory optimized",
+     "rows": [
+      {
+       "c": "Good for",
+       "a": "Web servers, small databases, dev and test",
+       "b": "In-memory caches, large databases, analytics"
+      },
+      {
+       "c": "AWS",
+       "a": "M, T",
+       "b": "R"
+      },
+      {
+       "c": "Azure",
+       "a": "D, B",
+       "b": "E"
+      },
+      {
+       "c": "Google Cloud",
+       "a": "E2, N2",
+       "b": "M2"
+      }
+     ],
+     "model": "General purpose (AWS M/T, Azure D/B, GCP E2/N2) is for web servers, small databases, dev and test. Memory optimized (AWS R, Azure E, GCP M2) is for in-memory caches, large databases and analytics.",
+     "explain": "احفظ الحروف: R/E/M2 للذاكرة."
+    },
+    {
+     "id": "L2-057",
+     "lab": "Lab 2",
+     "type": "compare",
+     "q": "Compare the Compute optimized and Storage optimized instance families.",
+     "a": "Compute optimized",
+     "b": "Storage optimized",
+     "rows": [
+      {
+       "c": "Good for",
+       "a": "Batch processing, encoding, gaming servers",
+       "b": "High-IOPS databases, data warehouses"
+      },
+      {
+       "c": "AWS",
+       "a": "C",
+       "b": "I, D"
+      },
+      {
+       "c": "Azure",
+       "a": "F",
+       "b": "L"
+      },
+      {
+       "c": "Google Cloud",
+       "a": "C2",
+       "b": "Z3"
+      }
+     ],
+     "model": "Compute optimized (AWS C, Azure F, GCP C2) is for batch processing, encoding and gaming servers. Storage optimized (AWS I/D, Azure L, GCP Z3) is for high-IOPS databases and data warehouses.",
+     "explain": "C/F/C2 للحوسبة، I-D/L/Z3 للتخزين."
+    },
+    {
+     "id": "L2-058",
+     "lab": "Lab 2",
+     "type": "compare",
+     "q": "Compare data egress and data ingress.",
+     "a": "Egress (outbound)",
+     "b": "Ingress (inbound)",
+     "rows": [
+      {
+       "c": "Direction",
+       "a": "Traffic leaving the cloud",
+       "b": "Traffic entering the cloud"
+      },
+      {
+       "c": "Billing",
+       "a": "Billed",
+       "b": "Usually free"
+      }
+     ],
+     "model": "Egress is traffic leaving the cloud and it is billed; it is a common hidden cost. Ingress is traffic entering the cloud and it is usually free.",
+     "explain": "لهذا أضفنا 500 GB outbound في الحاسبة."
+    },
+    {
+     "id": "L2-059",
+     "lab": "Lab 2",
+     "type": "compare",
+     "q": "Compare Linux and Windows as the VM operating system for pricing.",
+     "a": "Linux",
+     "b": "Windows / SQL Server",
+     "rows": [
+      {
+       "c": "Price",
+       "a": "Usually cheaper",
+       "b": "Licenses add to the hourly price"
+      },
+      {
+       "c": "In the Lab 2 scenario",
+       "a": "Used for the student portal",
+       "b": "Not used"
+      }
+     ],
+     "model": "Linux is usually cheaper and is the OS used in the student portal scenario. Windows or SQL Server licenses add to the hourly price of the VM.",
+     "explain": "الترخيص من التكاليف المخفية."
+    }
+   ]
+  },
+  {
+   "id": "lab3",
+   "title": "Lab 3",
+   "name": "VM Tutorial, Part 6: Snapshots",
+   "nameAr": "الآلة الافتراضية — اللقطات Snapshots",
+   "questions": [
+    {
+     "id": "L3-001",
+     "lab": "Lab 3",
+     "type": "command",
+     "q": "You want to shut down the Ubuntu VM cleanly before taking a snapshot. Which command do you run?",
+     "options": [
+      "sudo poweroff",
+      "sudo reboot",
+      "exit",
+      "Close the VMware window"
+     ],
+     "answer": 0,
+     "explain": "الأمر sudo poweroff ثم كتابة كلمة مرور student. لا تغلق نافذة VMware والجهاز يعمل."
+    },
+    {
+     "id": "L3-002",
+     "lab": "Lab 3",
+     "type": "mcq",
+     "q": "After running sudo poweroff, what do you type?",
+     "options": [
+      "The student password",
+      "yes",
+      "The snapshot name",
+      "Nothing, the VM restarts"
+     ],
+     "answer": 0,
+     "explain": "sudo يطلب كلمة مرور المستخدم student."
+    },
+    {
+     "id": "L3-003",
+     "lab": "Lab 3",
+     "type": "mcq",
+     "q": "Before taking the snapshot, what must the VM show?",
+     "options": [
+      "\"Powered off\"",
+      "\"Suspended\"",
+      "\"Running\"",
+      "\"You Are Here\""
+     ],
+     "answer": 0,
+     "explain": "انتظر حتى يظهر Powered off."
+    },
+    {
+     "id": "L3-004",
+     "lab": "Lab 3",
+     "type": "mcq",
+     "q": "Why do we take the snapshot of a powered-off VM?",
+     "options": [
+      "It is small and consistent",
+      "It is the only way VMware allows",
+      "It deletes the VM's old files",
+      "It makes the VM faster"
+     ],
+     "answer": 0,
+     "explain": "لقطة الجهاز المطفأ صغيرة ومتسقة (consistent)."
+    },
+    {
+     "id": "L3-005",
+     "lab": "Lab 3",
+     "type": "mcq",
+     "q": "When should you take the snapshot relative to your experiments?",
+     "options": [
+      "Before experimenting",
+      "After finishing all experiments",
+      "Only after an error occurs",
+      "It does not matter"
+     ],
+     "answer": 0,
+     "explain": "إذا لم تجرِ التغيير بعد، خذ اللقطة قبل أن تبدأ التجارب حتى تستطيع الرجوع للحالة النظيفة."
+    },
+    {
+     "id": "L3-006",
+     "lab": "Lab 3",
+     "type": "mcq",
+     "q": "Where do you open the Snapshot menu in VMware Workstation?",
+     "options": [
+      "VM > Snapshot (from the VMware menu bar)",
+      "File > Export to OVF",
+      "Edit > Preferences",
+      "View > Full Screen"
+     ],
+     "answer": 0,
+     "explain": "من شريط قوائم VMware: VM > Snapshot."
+    },
+    {
+     "id": "L3-007",
+     "lab": "Lab 3",
+     "type": "mcq",
+     "q": "When you choose Take Snapshot, which name does the dialog propose by default?",
+     "options": [
+      "Snapshot 1",
+      "clean-install",
+      "ubuntu-lab",
+      "Clone of ubuntu-lab"
+     ],
+     "answer": 0,
+     "explain": "الاسم المقترح افتراضياً Snapshot 1، ونغيره إلى clean-install."
+    },
+    {
+     "id": "L3-008",
+     "lab": "Lab 3",
+     "type": "mcq",
+     "q": "Which name do we give the snapshot in the lab?",
+     "options": [
+      "clean-install",
+      "Snapshot 1",
+      "ubuntu-lab-full",
+      "fresh-vm"
+     ],
+     "answer": 0,
+     "explain": "الاسم clean-install، ويُستخدم لاحقاً في Lab 4 كمصدر لكل النسخ المستنسخة."
+    },
+    {
+     "id": "L3-009",
+     "lab": "Lab 3",
+     "type": "mcq",
+     "q": "Which short description is suggested for the snapshot?",
+     "options": [
+      "Ubuntu Server 26.04.1 fresh install",
+      "Docker installed",
+      "Before export",
+      "Clone source"
+     ],
+     "answer": 0,
+     "explain": "الوصف المقترح: \"Ubuntu Server 26.04.1 fresh install\"."
+    },
+    {
+     "id": "L3-010",
+     "lab": "Lab 3",
+     "type": "mcq",
+     "q": "Which menu path opens the Snapshot Manager?",
+     "options": [
+      "VM > Snapshot > Snapshot Manager",
+      "File > Open",
+      "VM > Manage > Clone",
+      "VM > Power > Restart Guest"
+     ],
+     "answer": 0,
+     "explain": "VM > Snapshot > Snapshot Manager."
+    },
+    {
+     "id": "L3-011",
+     "lab": "Lab 3",
+     "type": "mcq",
+     "q": "In the Snapshot Manager, what does \"You Are Here\" mark?",
+     "options": [
+      "The current state of the VM",
+      "The oldest snapshot",
+      "The parent VM of a clone",
+      "The export folder"
+     ],
+     "answer": 0,
+     "explain": "\"You Are Here\" يشير إلى الحالة الحالية للجهاز."
+    },
+    {
+     "id": "L3-012",
+     "lab": "Lab 3",
+     "type": "mcq",
+     "q": "What does \"Revert to Snapshot: clean-install\" do?",
+     "options": [
+      "Returns the VM to the clean state and throws away later changes",
+      "Creates a full clone",
+      "Exports the VM to OVF",
+      "Deletes the snapshot only"
+     ],
+     "answer": 0,
+     "explain": "الرجوع للّقطة يعيد الجهاز للحالة النظيفة ويرمي كل التغييرات اللاحقة."
+    },
+    {
+     "id": "L3-013",
+     "lab": "Lab 3",
+     "type": "mcq",
+     "q": "What hardware does the VM page show for ubuntu-lab when it is powered off?",
+     "options": [
+      "4 GB memory, 2 processors, 20 GB disk",
+      "1 GB memory, 1 processor, 10 GB disk",
+      "8 GB memory, 4 processors, 50 GB disk",
+      "2 GB memory, 2 processors, 40 GB disk"
+     ],
+     "answer": 0,
+     "explain": "State: Powered off مع 4 GB ذاكرة، 2 معالج، و20 GB قرص."
+    },
+    {
+     "id": "L3-014",
+     "lab": "Lab 3",
+     "type": "mcq",
+     "q": "Which tool lists all snapshots of a VM?",
+     "options": [
+      "Snapshot Manager",
+      "Clone Virtual Machine Wizard",
+      "Library",
+      "Export to OVF"
+     ],
+     "answer": 0,
+     "explain": "Snapshot Manager يعرض كل اللقطات."
+    },
+    {
+     "id": "L3-015",
+     "lab": "Lab 3",
+     "type": "mcq",
+     "q": "After naming the snapshot, which button do you press?",
+     "options": [
+      "Take Snapshot",
+      "Cancel",
+      "Revert",
+      "Finish"
+     ],
+     "answer": 0,
+     "explain": "بعد كتابة الاسم والوصف اضغط Take Snapshot."
+    },
+    {
+     "id": "L3-016",
+     "lab": "Lab 3",
+     "type": "tf",
+     "q": "Reverting to a snapshot throws away all changes made after that snapshot.",
+     "answer": true,
+     "explain": "صحيح."
+    },
+    {
+     "id": "L3-017",
+     "lab": "Lab 3",
+     "type": "tf",
+     "q": "A snapshot of a running VM is smaller and more consistent than one of a powered-off VM.",
+     "answer": false,
+     "explain": "خطأ. المختبر يطلب إطفاء الجهاز لأن لقطة الجهاز المطفأ صغيرة ومتسقة."
+    },
+    {
+     "id": "L3-018",
+     "lab": "Lab 3",
+     "type": "tf",
+     "q": "VMware forces you to keep the default name \"Snapshot 1\".",
+     "answer": false,
+     "explain": "خطأ. نغيّر الاسم إلى clean-install ونضيف وصفاً."
+    },
+    {
+     "id": "L3-019",
+     "lab": "Lab 3",
+     "type": "tf",
+     "q": "You can add a short description to a snapshot, such as \"Ubuntu Server 26.04.1 fresh install\".",
+     "answer": true,
+     "explain": "صحيح."
+    },
+    {
+     "id": "L3-020",
+     "lab": "Lab 3",
+     "type": "tf",
+     "q": "Closing the VMware window is a correct way to power off the VM before a snapshot.",
+     "answer": false,
+     "explain": "خطأ. الإطفاء الصحيح بـ sudo poweroff ثم انتظار Powered off."
+    },
+    {
+     "id": "L3-021",
+     "lab": "Lab 3",
+     "type": "tf",
+     "q": "The Snapshot Manager shows the clean-install snapshot and marks the current state with \"You Are Here\".",
+     "answer": true,
+     "explain": "صحيح."
+    },
+    {
+     "id": "L3-022",
+     "lab": "Lab 3",
+     "type": "order",
+     "q": "Order the steps to take the clean-install snapshot.",
+     "steps": [
+      "Run sudo poweroff and type the student password",
+      "Wait until the VM shows \"Powered off\"",
+      "Choose VM > Snapshot from the VMware menu bar",
+      "Choose Take Snapshot",
+      "Name it clean-install and add a short description",
+      "Press Take Snapshot"
+     ],
+     "explain": "إطفاء ← انتظار Powered off ← VM > Snapshot ← Take Snapshot ← الاسم والوصف ← تأكيد."
+    },
+    {
+     "id": "L3-023",
+     "lab": "Lab 3",
+     "type": "order",
+     "q": "Order the steps to check and restore the snapshot.",
+     "steps": [
+      "Open VM > Snapshot > Snapshot Manager",
+      "Confirm clean-install is listed and \"You Are Here\" marks the current state",
+      "Choose \"Revert to Snapshot: clean-install\"",
+      "The VM returns to the clean state and later changes are thrown away"
+     ],
+     "explain": "افتح المدير، تأكد من اللقطة، ثم Revert للرجوع."
+    },
+    {
+     "id": "L3-024",
+     "lab": "Lab 3",
+     "type": "compare",
+     "q": "Compare \"Take Snapshot\" and \"Revert to Snapshot\".",
+     "a": "Take Snapshot",
+     "b": "Revert to Snapshot",
+     "rows": [
+      {
+       "c": "Purpose",
+       "a": "Saves the current state of the VM",
+       "b": "Returns the VM to a saved state"
+      },
+      {
+       "c": "Effect on later changes",
+       "a": "Keeps them; you can return to this point later",
+       "b": "Throws away changes made after the snapshot"
+      },
+      {
+       "c": "In the lab",
+       "a": "Name: clean-install, VM powered off",
+       "b": "Revert to Snapshot: clean-install"
+      }
+     ],
+     "model": "Take Snapshot saves the VM's current state (we named it clean-install, taken while powered off) so you can return to it later. Revert to Snapshot returns the VM to that saved clean state and throws away all changes made after it.",
+     "explain": "Take يحفظ، Revert يرجع ويمسح ما بعده."
+    },
+    {
+     "id": "L3-025",
+     "lab": "Lab 3",
+     "type": "compare",
+     "q": "Compare powering off with sudo poweroff and closing the VMware window while the VM runs.",
+     "a": "sudo poweroff",
+     "b": "Closing the window",
+     "rows": [
+      {
+       "c": "Correct way?",
+       "a": "Yes, a clean shutdown",
+       "b": "No, never do it while the VM runs"
+      },
+      {
+       "c": "Resulting state",
+       "a": "Powered off: small, consistent snapshot",
+       "b": "Not a clean powered-off state"
+      }
+     ],
+     "model": "sudo poweroff shuts the VM down cleanly; after the student password the VM shows Powered off, and a snapshot of it is small and consistent. Closing the window while it runs is not a proper shutdown and must be avoided.",
+     "explain": "دائماً sudo poweroff."
+    }
+   ]
+  },
+  {
+   "id": "lab4",
+   "title": "Lab 4",
+   "name": "Clone, Export, and Import Virtual Machines",
+   "nameAr": "الاستنساخ والتصدير والاستيراد للآلات الافتراضية",
+   "questions": [
+    {
+     "id": "L4-001",
+     "lab": "Lab 4",
+     "type": "mcq",
+     "q": "What is a linked clone?",
+     "options": [
+      "A VM that points to the parent's disk and stores only its own changes",
+      "A complete, separate copy of the parent's disk",
+      "An OVA file",
+      "A snapshot of a running VM"
+     ],
+     "answer": 0,
+     "explain": "Linked clone: مرجع للأصل، يشير إلى قرص الأب ويخزن تغييراته فقط."
+    },
+    {
+     "id": "L4-002",
+     "lab": "Lab 4",
+     "type": "mcq",
+     "q": "What is a full clone?",
+     "options": [
+      "A complete, separate copy of the disk",
+      "A small file of changes that points to the parent",
+      "A manifest of SHA checksums",
+      "A GRUB recovery entry"
+     ],
+     "answer": 0,
+     "explain": "Full clone: نسخة كاملة ومستقلة من القرص."
+    },
+    {
+     "id": "L4-003",
+     "lab": "Lab 4",
+     "type": "mcq",
+     "q": "Which clone type is created in seconds?",
+     "options": [
+      "Linked clone",
+      "Full clone",
+      "Both take about 4 minutes",
+      "Neither; cloning is not possible"
+     ],
+     "answer": 0,
+     "explain": "الـ linked لا ينسخ القرص، فقط ملف تغييرات صغير، لذلك يتم في ثوانٍ."
+    },
+    {
+     "id": "L4-004",
+     "lab": "Lab 4",
+     "type": "mcq",
+     "q": "Which clone type cannot run without the parent VM's files?",
+     "options": [
+      "Linked clone",
+      "Full clone",
+      "Imported VM",
+      "Exported OVA"
+     ],
+     "answer": 0,
+     "explain": "الـ linked يحتاج ملفات الأب ليعمل."
+    },
+    {
+     "id": "L4-005",
+     "lab": "Lab 4",
+     "type": "mcq",
+     "q": "Which clone type is best for backups, moving, and long-term use?",
+     "options": [
+      "Full clone",
+      "Linked clone",
+      "A snapshot",
+      "Spot instance"
+     ],
+     "answer": 0,
+     "explain": "الـ full مستقل تماماً، مناسب للنسخ الاحتياطي والنقل والاستخدام الطويل."
+    },
+    {
+     "id": "L4-006",
+     "lab": "Lab 4",
+     "type": "mcq",
+     "q": "Which clone type is best for quick labs and tests?",
+     "options": [
+      "Linked clone",
+      "Full clone",
+      "OVF export",
+      "Imported VM"
+     ],
+     "answer": 0,
+     "explain": "الـ linked سريع وصغير، مناسب للمختبرات والاختبارات السريعة."
+    },
+    {
+     "id": "L4-007",
+     "lab": "Lab 4",
+     "type": "mcq",
+     "q": "What does a clone inherit from its parent?",
+     "options": [
+      "The password, the SSH keys, the hostname, and the machine ID",
+      "Only the hardware settings",
+      "Nothing, it is a fresh install",
+      "Only the MAC address"
+     ],
+     "answer": 0,
+     "explain": "الـ clone يرث كل شيء: كلمة المرور، مفاتيح SSH، اسم الجهاز، و Machine ID. غيّرها قبل أن يستخدمه شخص آخر."
+    },
+    {
+     "id": "L4-008",
+     "lab": "Lab 4",
+     "type": "mcq",
+     "q": "What does OVF stand for?",
+     "options": [
+      "Open Virtualization Format",
+      "Open Virtual File",
+      "Optimized VMware Format",
+      "Online Volume Format"
+     ],
+     "answer": 0,
+     "explain": "OVF = Open Virtualization Format، معيار مفتوح يصف الـ VM حتى يعيد بناءها hypervisor آخر."
+    },
+    {
+     "id": "L4-009",
+     "lab": "Lab 4",
+     "type": "mcq",
+     "q": "What does the .ovf file hold?",
+     "options": [
+      "An XML description: CPU, memory, disks, network",
+      "The virtual disk with the OS and data",
+      "SHA checksums",
+      "A CD/DVD image"
+     ],
+     "answer": 0,
+     "explain": ".ovf = وصف XML للعتاد: CPU، الذاكرة، الأقراص، الشبكة."
+    },
+    {
+     "id": "L4-010",
+     "lab": "Lab 4",
+     "type": "mcq",
+     "q": "What does the .vmdk file hold?",
+     "options": [
+      "The virtual disk with the OS and data",
+      "The XML hardware description",
+      "SHA checksums",
+      "The snapshot list"
+     ],
+     "answer": 0,
+     "explain": ".vmdk = القرص الافتراضي بنظام التشغيل والبيانات."
+    },
+    {
+     "id": "L4-011",
+     "lab": "Lab 4",
+     "type": "mcq",
+     "q": "What does the .mf file hold?",
+     "options": [
+      "A manifest of SHA checksums to detect damaged files",
+      "The virtual disk",
+      "The install DVD",
+      "The VM's password"
+     ],
+     "answer": 0,
+     "explain": ".mf = Manifest يحتوي SHA checksums لكشف الملفات التالفة."
+    },
+    {
+     "id": "L4-012",
+     "lab": "Lab 4",
+     "type": "mcq",
+     "q": "When does an OVF export contain an .iso file?",
+     "options": [
+      "Only if the VM had a CD/DVD image attached",
+      "Always",
+      "Never",
+      "Only for linked clones"
+     ],
+     "answer": 0,
+     "explain": "الـ .iso يُصدَّر فقط إذا كان قرص CD/DVD متصلاً بالجهاز."
+    },
+    {
+     "id": "L4-013",
+     "lab": "Lab 4",
+     "type": "mcq",
+     "q": "What is an OVA?",
+     "options": [
+      "The same content as OVF packed into one single .ova file",
+      "A folder of four separate files",
+      "A linked clone",
+      "A VMware snapshot"
+     ],
+     "answer": 0,
+     "explain": "OVA = نفس محتوى OVF مضغوط في ملف واحد، أسهل للنسخ والإرسال."
+    },
+    {
+     "id": "L4-014",
+     "lab": "Lab 4",
+     "type": "mcq",
+     "q": "What is an advantage of the OVF format (several files) over OVA?",
+     "options": [
+      "It is easy to inspect and edit the .ovf description",
+      "It is a single file that is easier to send",
+      "It keeps all snapshots",
+      "It hides the disk"
+     ],
+     "answer": 0,
+     "explain": "OVF مجلد ملفات: سهل فحص وتعديل وصف .ovf. أما OVA فملف واحد أسهل للإرسال."
+    },
+    {
+     "id": "L4-015",
+     "lab": "Lab 4",
+     "type": "mcq",
+     "q": "How much free disk space should you keep before cloning or exporting?",
+     "options": [
+      "At least 6 GB",
+      "At least 500 MB",
+      "At least 100 GB",
+      "No space is needed"
+     ],
+     "answer": 0,
+     "explain": "احتفظ على الأقل بـ 6 GB فارغة."
+    },
+    {
+     "id": "L4-016",
+     "lab": "Lab 4",
+     "type": "mcq",
+     "q": "Before cloning, which VM state must you check?",
+     "options": [
+      "Powered off (not Suspended)",
+      "Suspended",
+      "Running",
+      "Paused"
+     ],
+     "answer": 0,
+     "explain": "الحالة يجب أن تكون Powered off وليس Suspended."
+    },
+    {
+     "id": "L4-017",
+     "lab": "Lab 4",
+     "type": "mcq",
+     "q": "How do you open the Clone wizard in VMware Workstation?",
+     "options": [
+      "VM > Manage > Clone...",
+      "File > Export to OVF...",
+      "VM > Snapshot > Take Snapshot",
+      "File > Open..."
+     ],
+     "answer": 0,
+     "explain": "من قائمة VM اختر Manage ثم Clone... فيفتح Clone Virtual Machine Wizard."
+    },
+    {
+     "id": "L4-018",
+     "lab": "Lab 4",
+     "type": "mcq",
+     "q": "The Clone... command is grayed out. What is the cause?",
+     "options": [
+      "The VM is running or suspended",
+      "The VM has no network",
+      "The disk is too big",
+      "The snapshot is named clean-install"
+     ],
+     "answer": 0,
+     "explain": "الاستنساخ متاح فقط لجهاز متوقف. أطفئه أولاً (Powered off)."
+    },
+    {
+     "id": "L4-019",
+     "lab": "Lab 4",
+     "type": "mcq",
+     "q": "In the Clone Source page, what do you select?",
+     "options": [
+      "An existing snapshot, then clean-install",
+      "The current state in the virtual machine",
+      "The parent's .vmx file",
+      "A new snapshot"
+     ],
+     "answer": 0,
+     "explain": "اختر An existing snapshot ثم clean-install حتى تبدأ كل نسخة من نفس الحالة المعروفة."
+    },
+    {
+     "id": "L4-020",
+     "lab": "Lab 4",
+     "type": "mcq",
+     "q": "Why not choose \"The current state\" as the clone source?",
+     "options": [
+      "It would include any later changes, and a linked clone would create a new snapshot",
+      "It is not allowed for full clones",
+      "It deletes the parent",
+      "It makes the clone a template"
+     ],
+     "answer": 0,
+     "explain": "الحالة الحالية تشمل أي تغييرات لاحقة، والـ linked clone سينشئ snapshot جديدة."
+    },
+    {
+     "id": "L4-021",
+     "lab": "Lab 4",
+     "type": "mcq",
+     "q": "Where do you enable Template mode to let other users clone this VM?",
+     "options": [
+      "VM > Settings > Options > Advanced",
+      "File > Preferences",
+      "VM > Snapshot > Snapshot Manager",
+      "Edit > Virtual Network Editor"
+     ],
+     "answer": 0,
+     "explain": "Template mode يُفعّل من VM > Settings > Options > Advanced."
+    },
+    {
+     "id": "L4-022",
+     "lab": "Lab 4",
+     "type": "mcq",
+     "q": "What is the default clone name, and what should you use instead?",
+     "options": [
+      "Clone of ubuntu-lab; use ubuntu-lab-linked or ubuntu-lab-full",
+      "ubuntu-lab; use Clone 1",
+      "clean-install; use Snapshot 1",
+      "VM1; use ubuntu-lab-imported"
+     ],
+     "answer": 0,
+     "explain": "الافتراضي Clone of ubuntu-lab، والأوضح ubuntu-lab-linked أو ubuntu-lab-full."
+    },
+    {
+     "id": "L4-023",
+     "lab": "Lab 4",
+     "type": "mcq",
+     "q": "Where should you store the cloned VMs?",
+     "options": [
+      "C:\\VMs (keep VMs in one folder)",
+      "The default path under the Windows profile",
+      "C:\\ISOs",
+      "The Desktop"
+     ],
+     "answer": 0,
+     "explain": "استخدم Browse... إلى C:\\VMs. المسار الافتراضي داخل ملف تعريف Windows."
+    },
+    {
+     "id": "L4-024",
+     "lab": "Lab 4",
+     "type": "mcq",
+     "q": "Which line in the VM details proves that a VM is a linked clone?",
+     "options": [
+      "Clone of (pointing to the parent's .vmx)",
+      "Virtualization: vmware",
+      "State: Powered off",
+      "Snapshot: clean-install"
+     ],
+     "answer": 0,
+     "explain": "سطر Clone of يشير إلى ملف .vmx الخاص بالأب، وهو دليل أن الجهاز linked."
+    },
+    {
+     "id": "L4-025",
+     "lab": "Lab 4",
+     "type": "mcq",
+     "q": "Which clone type shows a progress bar while being created?",
+     "options": [
+      "Full clone",
+      "Linked clone",
+      "Both",
+      "Neither"
+     ],
+     "answer": 0,
+     "explain": "شريط التقدم لا يظهر أبداً مع linked، لأن القرص في الـ full يُنسخ فعلاً."
+    },
+    {
+     "id": "L4-026",
+     "lab": "Lab 4",
+     "type": "mcq",
+     "q": "How long did the full clone take on the lab PC?",
+     "options": [
+      "About 1 minute (21:46 to 21:47)",
+      "A few seconds",
+      "About 4 minutes",
+      "About 1 hour"
+     ],
+     "answer": 0,
+     "explain": "حوالي دقيقة. القرص الأبطأ يأخذ وقتاً أطول، و30 طالباً معاً يبطئون بعضهم."
+    },
+    {
+     "id": "L4-027",
+     "lab": "Lab 4",
+     "type": "mcq",
+     "q": "In the lab results, how much disk did each clone use for its own files?",
+     "options": [
+      "Linked: 200 MB, Full: 4.9 GB",
+      "Linked: 4.9 GB, Full: 200 MB",
+      "Both: 2.7 GB",
+      "Linked: 20 GB, Full: 20 GB"
+     ],
+     "answer": 0,
+     "explain": "Linked 200 MB مقابل Full 4.9 GB، أي أن الـ full أكبر بحوالي 25 مرة."
+    },
+    {
+     "id": "L4-028",
+     "lab": "Lab 4",
+     "type": "mcq",
+     "q": "Why does the full clone take longer in a lab room with 30 students?",
+     "options": [
+      "They all copy at once and share one disk, slowing each other down",
+      "The network is disconnected",
+      "Linked clones block full clones",
+      "VMware limits cloning to one per day"
+     ],
+     "answer": 0,
+     "explain": "30 طالباً ينسخون معاً على قرص مشترك فيبطئ بعضهم بعضاً."
+    },
+    {
+     "id": "L4-029",
+     "lab": "Lab 4",
+     "type": "mcq",
+     "q": "On first power-on, VMware shows \"Side channel mitigations\". What is it?",
+     "options": [
+      "Protection against attacks such as Spectre and Meltdown, at a small cost in speed; click OK",
+      "A virus warning; delete the VM",
+      "A licence error",
+      "A request to update Ubuntu"
+     ],
+     "answer": 0,
+     "explain": "رسالة طبيعية: حماية من هجمات مثل Spectre و Meltdown بتكلفة صغيرة في السرعة. اضغط OK."
+    },
+    {
+     "id": "L4-030",
+     "lab": "Lab 4",
+     "type": "mcq",
+     "q": "What does the \"Removable devices\" message mean?",
+     "options": [
+      "A USB or optical device is connected to the host or to one VM, never both; click OK",
+      "The disk was removed",
+      "The VM has no CD/DVD",
+      "The clone lost its parent"
+     ],
+     "answer": 0,
+     "explain": "جهاز USB أو قرص ضوئي يتصل إما بالمضيف أو بـ VM واحد، لا بالاثنين. اضغط OK."
+    },
+    {
+     "id": "L4-031",
+     "lab": "Lab 4",
+     "type": "mcq",
+     "q": "To recover a forgotten password, what do you do first?",
+     "options": [
+      "VM > Power > Restart Guest, then press Esc repeatedly until the GRUB menu appears",
+      "File > Export to OVF",
+      "Delete /etc/machine-id",
+      "Revert to the snapshot"
+     ],
+     "answer": 0,
+     "explain": "أعد تشغيل الضيف، انقر داخل الشاشة واضغط Esc عدة مرات حتى تظهر قائمة GRUB."
+    },
+    {
+     "id": "L4-032",
+     "lab": "Lab 4",
+     "type": "mcq",
+     "q": "In the GRUB menu, what do you choose for password recovery?",
+     "options": [
+      "Advanced options for Ubuntu, then the line ending with (recovery mode)",
+      "Ubuntu (the first line)",
+      "Memory test",
+      "UEFI Firmware Settings"
+     ],
+     "answer": 0,
+     "explain": "Advanced options for Ubuntu ثم السطر المنتهي بـ (recovery mode)."
+    },
+    {
+     "id": "L4-033",
+     "lab": "Lab 4",
+     "type": "mcq",
+     "q": "In the Recovery Menu, which entry do you select?",
+     "options": [
+      "root — Drop to root shell prompt",
+      "resume — Resume normal boot",
+      "network — Enable networking",
+      "clean — Try to make free space"
+     ],
+     "answer": 0,
+     "explain": "اختر root ثم Enter للصيانة؛ يفتح shell بصلاحيات root بدون كلمة مرور."
+    },
+    {
+     "id": "L4-034",
+     "lab": "Lab 4",
+     "type": "mcq",
+     "q": "In the recovery root shell, the file system starts in which mode?",
+     "options": [
+      "Read-only",
+      "Read-write",
+      "Encrypted",
+      "Unmounted"
+     ],
+     "answer": 0,
+     "explain": "نظام الملفات يبدأ للقراءة فقط، لذلك نحتاج mount -o remount,rw /."
+    },
+    {
+     "id": "L4-035",
+     "lab": "Lab 4",
+     "type": "command",
+     "q": "In the recovery root shell, which command makes the disk writable?",
+     "options": [
+      "mount -o remount,rw /",
+      "ls /home",
+      "passwd student",
+      "sudo poweroff"
+     ],
+     "answer": 0,
+     "explain": "mount -o remount,rw / يعيد تركيب الجذر بصلاحية الكتابة."
+    },
+    {
+     "id": "L4-036",
+     "lab": "Lab 4",
+     "type": "command",
+     "q": "Which command shows the user name (student) in recovery mode?",
+     "options": [
+      "ls /home",
+      "hostnamectl",
+      "ip a",
+      "cat Dockerfile"
+     ],
+     "answer": 0,
+     "explain": "ls /home يعرض مجلدات المستخدمين، فيظهر student."
+    },
+    {
+     "id": "L4-037",
+     "lab": "Lab 4",
+     "type": "command",
+     "q": "Which command sets a new password for the user student?",
+     "options": [
+      "passwd student",
+      "hostnamectl set-hostname student",
+      "mount -o remount,rw /",
+      "sudo systemd-machine-id-setup"
+     ],
+     "answer": 0,
+     "explain": "passwd student، ثم اكتب الكلمة مرتين (لا يظهر شيء أثناء الكتابة)."
+    },
+    {
+     "id": "L4-038",
+     "lab": "Lab 4",
+     "type": "mcq",
+     "q": "What message confirms that the password was changed?",
+     "options": [
+      "password updated successfully",
+      "Login incorrect",
+      "Hello from Docker!",
+      "port is already allocated"
+     ],
+     "answer": 0,
+     "explain": "الرسالة password updated successfully. بعدها reboot."
+    },
+    {
+     "id": "L4-039",
+     "lab": "Lab 4",
+     "type": "mcq",
+     "q": "After reboot you get \"Login incorrect\". What is the likely cause?",
+     "options": [
+      "A typo or the wrong password (nothing shows while typing)",
+      "The VM is a linked clone",
+      "The ISO is attached",
+      "The machine ID is duplicated"
+     ],
+     "answer": 0,
+     "explain": "خطأ كتابة أو كلمة خاطئة. أعد الكتابة، أو أعد ضبطها من recovery mode."
+    },
+    {
+     "id": "L4-040",
+     "lab": "Lab 4",
+     "type": "mcq",
+     "q": "Anyone with access to the VM can reset the password with recovery mode. How do real servers protect against this?",
+     "options": [
+      "Disk encryption and a GRUB password",
+      "A longer hostname",
+      "A linked clone",
+      "Exporting to OVA"
+     ],
+     "answer": 0,
+     "explain": "الخوادم الحقيقية تستخدم تشفير القرص وكلمة مرور لـ GRUB."
+    },
+    {
+     "id": "L4-041",
+     "lab": "Lab 4",
+     "type": "command",
+     "q": "Which command changes the clone's hostname?",
+     "options": [
+      "sudo hostnamectl set-hostname NEW-NAME",
+      "passwd NEW-NAME",
+      "sudo docker --name NEW-NAME",
+      "ls /home"
+     ],
+     "answer": 0,
+     "explain": "hostnamectl set-hostname. لا رسالة تعني النجاح، والـ prompt يتغير بعد الدخول التالي."
+    },
+    {
+     "id": "L4-042",
+     "lab": "Lab 4",
+     "type": "command",
+     "q": "Which command shows the hostname, \"Virtualization: vmware\", and the Machine ID?",
+     "options": [
+      "hostnamectl",
+      "ip a",
+      "ls /home",
+      "sudo docker ps"
+     ],
+     "answer": 0,
+     "explain": "hostnamectl يعرض الاسم ونوع الافتراضية و Machine ID. أما ip a فيعرض MAC و IP."
+    },
+    {
+     "id": "L4-043",
+     "lab": "Lab 4",
+     "type": "command",
+     "q": "Which command shows the clone's MAC and IP address?",
+     "options": [
+      "ip a",
+      "hostnamectl set-hostname",
+      "passwd",
+      "mount -o remount,rw /"
+     ],
+     "answer": 0,
+     "explain": "ip a يعرض واجهات الشبكة: عنوان MAC و IP."
+    },
+    {
+     "id": "L4-044",
+     "lab": "Lab 4",
+     "type": "mcq",
+     "q": "After cloning, what does VMware change automatically and what stays copied?",
+     "options": [
+      "VMware gives a new MAC address, but the Machine ID is copied with the disk",
+      "VMware changes the Machine ID, but the MAC is copied",
+      "Both are changed",
+      "Neither is changed"
+     ],
+     "answer": 0,
+     "explain": "VMware يعطي MAC جديداً، لكن Machine ID يُنسخ مع القرص."
+    },
+    {
+     "id": "L4-045",
+     "lab": "Lab 4",
+     "type": "mcq",
+     "q": "Why is a duplicated Machine ID a problem?",
+     "options": [
+      "Two machines with one ID confuse DHCP and monitoring",
+      "It makes the disk read-only",
+      "It stops Docker",
+      "It deletes snapshots"
+     ],
+     "answer": 0,
+     "explain": "جهازان بنفس المعرّف يربكان DHCP وأنظمة المراقبة."
+    },
+    {
+     "id": "L4-046",
+     "lab": "Lab 4",
+     "type": "command",
+     "q": "How do you generate a new Machine ID on the clone?",
+     "options": [
+      "sudo rm /etc/machine-id, then sudo systemd-machine-id-setup",
+      "sudo hostnamectl set-hostname new-id",
+      "passwd machine-id",
+      "ip a"
+     ],
+     "answer": 0,
+     "explain": "احذف /etc/machine-id ثم شغّل systemd-machine-id-setup."
+    },
+    {
+     "id": "L4-047",
+     "lab": "Lab 4",
+     "type": "mcq",
+     "q": "How do you start an export to OVF?",
+     "options": [
+      "Select the VM (Powered off), then File > Export to OVF...",
+      "VM > Manage > Clone...",
+      "File > Open...",
+      "VM > Snapshot > Take Snapshot"
+     ],
+     "answer": 0,
+     "explain": "اختر ubuntu-lab-full وهو Powered off ثم File > Export to OVF... (متاح فقط لجهاز متوقف)."
+    },
+    {
+     "id": "L4-048",
+     "lab": "Lab 4",
+     "type": "mcq",
+     "q": "In the export dialog, what decides whether you get OVF or OVA?",
+     "options": [
+      "The file name: ubuntu-lab-full gives an OVF folder of 4 files; ubuntu-lab-full.ova gives one file",
+      "A checkbox in VM settings",
+      "The clone type",
+      "The size of the disk"
+     ],
+     "answer": 0,
+     "explain": "اسم الملف يحدد الصيغة: بدون امتداد ← OVF (4 ملفات)، و .ova ← ملف واحد."
+    },
+    {
+     "id": "L4-049",
+     "lab": "Lab 4",
+     "type": "mcq",
+     "q": "Which folder is created for the exports in the lab?",
+     "options": [
+      "C:\\VMs\\Exports",
+      "C:\\ISOs",
+      "C:\\VMs\\Imported",
+      "C:\\Windows\\Temp"
+     ],
+     "answer": 0,
+     "explain": "الحوار فُتح في C:\\ISOs، فنستخدم New folder وننشئ C:\\VMs\\Exports."
+    },
+    {
+     "id": "L4-050",
+     "lab": "Lab 4",
+     "type": "mcq",
+     "q": "The exported files include a 2.7 GB .iso. Why, and how do you avoid it?",
+     "options": [
+      "The install DVD was still attached; disconnect the CD/DVD (Settings > CD/DVD) before exporting",
+      "The disk is corrupted; run passwd",
+      "It is the snapshot; delete it",
+      "OVF always includes an ISO"
+     ],
+     "answer": 0,
+     "explain": "قرص التثبيت كان ما زال متصلاً. افصل CD/DVD قبل التصدير فلا تُنسخ الـ 2.7 GB."
+    },
+    {
+     "id": "L4-051",
+     "lab": "Lab 4",
+     "type": "mcq",
+     "q": "What is the size of the .ovf file in the lab export?",
+     "options": [
+      "About 12 KB (XML hardware description)",
+      "2.7 GB",
+      "1 KB",
+      "4.9 GB"
+     ],
+     "answer": 0,
+     "explain": ".ovf حوالي 12 KB، .vmdk حوالي 2.7 GB، .iso حوالي 2.7 GB، .mf حوالي 1 KB."
+    },
+    {
+     "id": "L4-052",
+     "lab": "Lab 4",
+     "type": "mcq",
+     "q": "How do you import an OVF in VMware Workstation?",
+     "options": [
+      "File > Open... (Ctrl+O) and pick the .ovf file",
+      "File > Import",
+      "VM > Manage > Import",
+      "Drag the .mf file into VMware"
+     ],
+     "answer": 0,
+     "explain": "لا يوجد أمر Import؛ الاستيراد عبر File > Open... ثم اختيار ملف .ovf."
+    },
+    {
+     "id": "L4-053",
+     "lab": "Lab 4",
+     "type": "mcq",
+     "q": "Which name and storage path are used for the imported VM?",
+     "options": [
+      "ubuntu-lab-imported, stored in C:\\VMs\\Imported",
+      "ubuntu-lab-full, stored in C:\\VMs\\Exports",
+      "Clone of ubuntu-lab, stored in C:\\ISOs",
+      "clean-install, stored in C:\\VMs"
+     ],
+     "answer": 0,
+     "explain": "الاسم ubuntu-lab-imported والمسار C:\\VMs\\Imported، و VMware ينسخ القرص هناك."
+    },
+    {
+     "id": "L4-054",
+     "lab": "Lab 4",
+     "type": "mcq",
+     "q": "What did the imported VM lose compared with the original?",
+     "options": [
+      "The Sound Card, the snapshots, and the Clone of line",
+      "Its RAM and CPUs",
+      "Its virtual disk",
+      "Its NAT network"
+     ],
+     "answer": 0,
+     "explain": "العتاد نفسه (4 GB، 2 CPU، 20 GB، NAT)، لكن بطاقة الصوت اختفت، ولا توجد snapshots ولا سطر Clone of، لأن الحالة الحالية فقط تُصدَّر."
+    },
+    {
+     "id": "L4-055",
+     "lab": "Lab 4",
+     "type": "mcq",
+     "q": "Which password works on the imported VM?",
+     "options": [
+      "The one inside the exported disk",
+      "The one you reset on the linked clone",
+      "No password is needed",
+      "The Windows password"
+     ],
+     "answer": 0,
+     "explain": "كلمة المرور هي الموجودة داخل القرص المُصدَّر، وليست التي غيّرتها على الـ linked clone."
+    },
+    {
+     "id": "L4-056",
+     "lab": "Lab 4",
+     "type": "mcq",
+     "q": "The keyboard does not type inside the VM. What is the fix?",
+     "options": [
+      "Click inside the screen or press Ctrl+G",
+      "Reinstall VMware",
+      "Run passwd",
+      "Export the VM"
+     ],
+     "answer": 0,
+     "explain": "الإدخال ما زال مع Windows. انقر داخل الشاشة أو اضغط Ctrl+G."
+    },
+    {
+     "id": "L4-057",
+     "lab": "Lab 4",
+     "type": "mcq",
+     "q": "A linked clone will not start. What is the likely cause and fix?",
+     "options": [
+      "The parent's files were moved or deleted; put the parent back in place",
+      "The ISO is attached; disconnect it",
+      "The password is wrong; run passwd",
+      "The VM is suspended; export it"
+     ],
+     "answer": 0,
+     "explain": "الـ linked يعتمد على ملفات الأب. أعد الأب لمكانه، ولا تحذف الأب طالما توجد نسخة linked تعتمد عليه."
+    },
+    {
+     "id": "L4-058",
+     "lab": "Lab 4",
+     "type": "scenario",
+     "q": "You must give 30 students identical VMs on lab PCs with little disk space. Which clone type is most appropriate?",
+     "options": [
+      "Linked clone",
+      "Full clone",
+      "OVA export for each student",
+      "Fresh install on each PC"
+     ],
+     "answer": 0,
+     "explain": "الـ linked أصغر (200 MB) وأسرع (ثوانٍ)، مناسب للمختبرات السريعة ومساحة القرص القليلة."
+    },
+    {
+     "id": "L4-059",
+     "lab": "Lab 4",
+     "type": "scenario",
+     "q": "You want to move a VM to another PC and keep it long-term without the parent. Which is most appropriate?",
+     "options": [
+      "Full clone (or export to OVF/OVA)",
+      "Linked clone",
+      "Revert to snapshot",
+      "Take a new snapshot only"
+     ],
+     "answer": 0,
+     "explain": "الـ full مستقل تماماً ويمكن نقله، والتصدير OVF/OVA هو طريقة النقل والمشاركة."
+    },
+    {
+     "id": "L4-060",
+     "lab": "Lab 4",
+     "type": "tf",
+     "q": "A linked clone can run even if the parent VM is deleted.",
+     "answer": false,
+     "explain": "خطأ. الـ linked يحتاج ملفات الأب ليعمل."
+    },
+    {
+     "id": "L4-061",
+     "lab": "Lab 4",
+     "type": "tf",
+     "q": "A full clone has no \"Clone of\" line and can be moved or kept without the parent.",
+     "answer": true,
+     "explain": "صحيح."
+    },
+    {
+     "id": "L4-062",
+     "lab": "Lab 4",
+     "type": "tf",
+     "q": "Both linked and full clones inherit the parent's password and Machine ID.",
+     "answer": true,
+     "explain": "صحيح. كلاهما يرث كلمة المرور و Machine ID."
+    },
+    {
+     "id": "L4-063",
+     "lab": "Lab 4",
+     "type": "tf",
+     "q": "You should run the clone and the parent on one network only after renaming the clone.",
+     "answer": true,
+     "explain": "صحيح. غيّر الـ hostname أولاً حتى لا يتشارك جهازان نفس الاسم."
+    },
+    {
+     "id": "L4-064",
+     "lab": "Lab 4",
+     "type": "tf",
+     "q": "An exported VM carries its whole disk, users, and data, so you should share it only with trusted people and keep it off public links.",
+     "answer": true,
+     "explain": "صحيح. هذه ملاحظة الأمان الخاصة بالتصدير."
+    },
+    {
+     "id": "L4-065",
+     "lab": "Lab 4",
+     "type": "tf",
+     "q": "VMware Workstation has a dedicated File > Import command for OVF files.",
+     "answer": false,
+     "explain": "خطأ. الاستيراد يتم عبر File > Open..."
+    },
+    {
+     "id": "L4-066",
+     "lab": "Lab 4",
+     "type": "tf",
+     "q": "OVF export keeps all the VM's snapshots.",
+     "answer": false,
+     "explain": "خطأ. الحالة الحالية فقط تُصدَّر، فلا snapshots في الجهاز المستورد."
+    },
+    {
+     "id": "L4-067",
+     "lab": "Lab 4",
+     "type": "tf",
+     "q": "hostnamectl set-hostname prints a confirmation message when it succeeds.",
+     "answer": false,
+     "explain": "خطأ. لا رسالة تعني النجاح، والـ prompt يتغير بعد الدخول التالي."
+    },
+    {
+     "id": "L4-068",
+     "lab": "Lab 4",
+     "type": "tf",
+     "q": "While typing a new password with passwd, nothing is shown on the screen.",
+     "answer": true,
+     "explain": "صحيح. لا يظهر أي شيء أثناء الكتابة، اكتبها مرتين."
+    },
+    {
+     "id": "L4-069",
+     "lab": "Lab 4",
+     "type": "tf",
+     "q": "You can close the VM window while it runs instead of shutting it down before cloning.",
+     "answer": false,
+     "explain": "خطأ. أطفئه بشكل صحيح بـ sudo poweroff، ولا تغلق النافذة وهو يعمل."
+    },
+    {
+     "id": "L4-070",
+     "lab": "Lab 4",
+     "type": "tf",
+     "q": "Export to OVF is available only for a stopped (Powered off) VM.",
+     "answer": true,
+     "explain": "صحيح. Cannot export سببه أن الجهاز يعمل أو معلّق."
+    },
+    {
+     "id": "L4-071",
+     "lab": "Lab 4",
+     "type": "tf",
+     "q": "The imported VM is a new, separate machine.",
+     "answer": true,
+     "explain": "صحيح."
+    },
+    {
+     "id": "L4-072",
+     "lab": "Lab 4",
+     "type": "order",
+     "q": "Order the steps to create a clone in VMware Workstation.",
+     "steps": [
+      "Select the parent ubuntu-lab (State: Powered off, snapshot clean-install)",
+      "Choose VM > Manage > Clone...",
+      "On the Welcome page, click Next",
+      "Clone Source: An existing snapshot → clean-install",
+      "Choose the clone type (linked or full)",
+      "Set the name (ubuntu-lab-linked / ubuntu-lab-full) and location C:\\VMs",
+      "Click Finish"
+     ],
+     "explain": "الترتيب كما في خطوات المختبر 1 إلى 6."
+    },
+    {
+     "id": "L4-073",
+     "lab": "Lab 4",
+     "type": "order",
+     "q": "Order the steps to recover a forgotten password.",
+     "steps": [
+      "VM > Power > Restart Guest, then press Esc until GRUB appears",
+      "Choose Advanced options for Ubuntu",
+      "Choose the line ending with (recovery mode)",
+      "Select root, then press Enter for maintenance",
+      "mount -o remount,rw /",
+      "ls /home",
+      "passwd student",
+      "reboot, then log in as student"
+     ],
+     "explain": "GRUB ← recovery ← root ← جعل القرص قابلاً للكتابة ← معرفة اسم المستخدم ← تغيير الكلمة ← إعادة التشغيل."
+    },
+    {
+     "id": "L4-074",
+     "lab": "Lab 4",
+     "type": "order",
+     "q": "Order the steps to export a VM to OVF.",
+     "steps": [
+      "Select ubuntu-lab-full (State: Powered off)",
+      "Choose File > Export to OVF...",
+      "Create and choose the folder C:\\VMs\\Exports",
+      "Type the file name (it decides OVF or OVA)",
+      "Click Save",
+      "Wait for the export to finish (about 4 minutes)"
+     ],
+     "explain": "اختيار الجهاز ← أمر التصدير ← المجلد ← الاسم ← حفظ ← انتظار."
+    },
+    {
+     "id": "L4-075",
+     "lab": "Lab 4",
+     "type": "order",
+     "q": "Order the steps to import a VM from OVF.",
+     "steps": [
+      "Choose File > Open... (Ctrl+O)",
+      "Pick the .ovf file and click Open",
+      "Name it ubuntu-lab-imported",
+      "Set the storage path C:\\VMs\\Imported",
+      "Click Import and wait for the progress bar",
+      "Power it on and test it"
+     ],
+     "explain": "Open ← اختيار .ovf ← الاسم ← المسار ← Import ← التشغيل والاختبار."
+    },
+    {
+     "id": "L4-076",
+     "lab": "Lab 4",
+     "type": "order",
+     "q": "Order the steps to fix the clone's identity and check it.",
+     "steps": [
+      "sudo hostnamectl set-hostname NEW-NAME",
+      "Log in again: the prompt shows the new name",
+      "hostnamectl and ip a: check name, Machine ID, MAC and IP",
+      "sudo poweroff before the next step"
+     ],
+     "explain": "تغيير الاسم ← الدخول مجدداً ← التحقق ← الإطفاء الصحيح."
+    },
+    {
+     "id": "L4-077",
+     "lab": "Lab 4",
+     "type": "order",
+     "q": "Order the commands to give a clone a new Machine ID.",
+     "steps": [
+      "sudo rm /etc/machine-id",
+      "sudo systemd-machine-id-setup",
+      "hostnamectl (check the new Machine ID)"
+     ],
+     "explain": "احذف الملف أولاً ثم أنشئ معرفاً جديداً ثم تحقق."
+    },
+    {
+     "id": "L4-078",
+     "lab": "Lab 4",
+     "type": "compare",
+     "q": "Compare a linked clone and a full clone.",
+     "a": "Linked clone",
+     "b": "Full clone",
+     "rows": [
+      {
+       "c": "What it is",
+       "a": "Points to the parent's disk and stores only its own changes",
+       "b": "A complete, separate copy of the disk"
+      },
+      {
+       "c": "Speed",
+       "a": "Seconds",
+       "b": "Longer: the disk is copied (about 1 minute)"
+      },
+      {
+       "c": "Disk space",
+       "a": "Very small (200 MB)",
+       "b": "About the size of the parent's used data (4.9 GB)"
+      },
+      {
+       "c": "Independence",
+       "a": "Needs the parent's files to run",
+       "b": "Fully independent"
+      },
+      {
+       "c": "Best for",
+       "a": "Quick labs and tests",
+       "b": "Backups, moving, long-term use"
+      }
+     ],
+     "model": "A linked clone points to the parent's disk and stores only its changes, so it is created in seconds and is very small (about 200 MB), but it cannot run without the parent; it is best for quick labs. A full clone is a complete copy of the disk, so it takes longer (about 1 minute) and is larger (about 4.9 GB), but it is fully independent; it is best for backups, moving and long-term use. Both inherit the parent's password and Machine ID.",
+     "explain": "هذا أهم سؤال مقارنة في Lab 4."
+    },
+    {
+     "id": "L4-079",
+     "lab": "Lab 4",
+     "type": "compare",
+     "q": "Compare OVF and OVA.",
+     "a": "OVF",
+     "b": "OVA",
+     "rows": [
+      {
+       "c": "Form",
+       "a": "A folder of several files",
+       "b": "One single .ova file"
+      },
+      {
+       "c": "Advantage",
+       "a": "Easy to inspect and edit the .ovf description",
+       "b": "Easier to copy and send"
+      },
+      {
+       "c": "How to get it on export",
+       "a": "File name ubuntu-lab-full (no extension)",
+       "b": "File name ubuntu-lab-full.ova"
+      }
+     ],
+     "model": "OVF is a folder of several files (.ovf, .vmdk, .mf and .iso if attached); it is easy to inspect and edit the .ovf description. OVA packs the same content into one .ova file, which is easier to copy and send. On export, the file name decides the format.",
+     "explain": "المحتوى نفسه، الفرق في الشكل."
+    },
+    {
+     "id": "L4-080",
+     "lab": "Lab 4",
+     "type": "compare",
+     "q": "Compare the original VM and the imported VM.",
+     "a": "Original VM",
+     "b": "Imported VM",
+     "rows": [
+      {
+       "c": "Sound Card",
+       "a": "Present",
+       "b": "Gone: OVF does not carry every device"
+      },
+      {
+       "c": "Snapshots / Clone of",
+       "a": "Has its snapshots",
+       "b": "No snapshots and no Clone of line"
+      },
+      {
+       "c": "CD/DVD",
+       "a": "Points to the original ISO",
+       "b": "Points to a copy in the Imported folder"
+      }
+     ],
+     "model": "The imported VM keeps the same hardware (4 GB RAM, 2 CPUs, 20 GB disk, NAT), but the Sound Card is gone because OVF does not carry every device, it has no snapshots and no Clone of line because only the current state is exported, and its CD/DVD points to a copy of the ISO in the Imported folder.",
+     "explain": "العتاد الأساسي نفسه."
+    },
+    {
+     "id": "L4-081",
+     "lab": "Lab 4",
+     "type": "compare",
+     "q": "Compare the MAC address and the Machine ID on a new clone.",
+     "a": "MAC address",
+     "b": "Machine ID",
+     "rows": [
+      {
+       "c": "After cloning",
+       "a": "VMware gives the clone a new one",
+       "b": "Copied with the disk (duplicate)"
+      },
+      {
+       "c": "Fix needed",
+       "a": "None",
+       "b": "sudo rm /etc/machine-id, then sudo systemd-machine-id-setup"
+      },
+      {
+       "c": "Shown by",
+       "a": "ip a",
+       "b": "hostnamectl"
+      }
+     ],
+     "model": "VMware gives the clone a new MAC address (seen with ip a), but the Machine ID is copied with the disk (seen with hostnamectl). Two machines with one ID confuse DHCP and monitoring, so delete /etc/machine-id and run systemd-machine-id-setup.",
+     "explain": "الـ MAC يتغير تلقائياً، الـ Machine ID لا."
+    }
+   ]
+  },
+  {
+   "id": "lab6",
+   "title": "Lab 6",
+   "name": "Docker Basics",
+   "nameAr": "أساسيات Docker",
+   "questions": [
+    {
+     "id": "L6-001",
+     "lab": "Lab 6",
+     "type": "mcq",
+     "q": "Why is a container smaller and faster to start than a VM?",
+     "options": [
+      "It shares the host's kernel instead of carrying a whole operating system",
+      "It has its own guest OS",
+      "It runs on a hypervisor",
+      "It always uses a GPU"
+     ],
+     "answer": 0,
+     "explain": "الـ VM تحمل نظام تشغيل كاملاً، أما الحاوية فتشارك نواة (kernel) المضيف، لذلك أصغر وتبدأ في ثوانٍ."
+    },
+    {
+     "id": "L6-002",
+     "lab": "Lab 6",
+     "type": "mcq",
+     "q": "What is a Docker image?",
+     "options": [
+      "The recipe (read-only)",
+      "A running copy of a container",
+      "A volume on the host",
+      "The Docker daemon"
+     ],
+     "answer": 0,
+     "explain": "Image = الوصفة (للقراءة فقط). Container = نسخة عاملة من الـ image."
+    },
+    {
+     "id": "L6-003",
+     "lab": "Lab 6",
+     "type": "mcq",
+     "q": "What is a Docker container?",
+     "options": [
+      "A running copy of an image",
+      "A read-only recipe",
+      "A registry",
+      "A hypervisor"
+     ],
+     "answer": 0,
+     "explain": "الحاوية نسخة عاملة من الـ image."
+    },
+    {
+     "id": "L6-004",
+     "lab": "Lab 6",
+     "type": "mcq",
+     "q": "In the VM stack, what runs the guest operating systems? In the container stack, what runs the containers?",
+     "options": [
+      "Hypervisor (VMware) / Docker Engine",
+      "Docker Engine / Hypervisor",
+      "Registry / Daemon",
+      "Kernel / Volume"
+     ],
+     "answer": 0,
+     "explain": "الآلات الافتراضية فوق Hypervisor (VMware)، والحاويات فوق Docker Engine على Host OS (Linux)."
+    },
+    {
+     "id": "L6-005",
+     "lab": "Lab 6",
+     "type": "mcq",
+     "q": "In Docker's architecture, which component pulls images and creates containers?",
+     "options": [
+      "The Docker daemon",
+      "The Docker client",
+      "The browser",
+      "The registry"
+     ],
+     "answer": 0,
+     "explain": "الـ client يرسل أمرك إلى الـ daemon، والـ daemon يسحب الصورة من الـ registry إذا لم تكن محلية ثم ينشئ الحاويات ويشغلها."
+    },
+    {
+     "id": "L6-006",
+     "lab": "Lab 6",
+     "type": "mcq",
+     "q": "What is Docker Hub in the Docker architecture?",
+     "options": [
+      "The registry images are pulled from",
+      "The daemon",
+      "A local container",
+      "A volume"
+     ],
+     "answer": 0,
+     "explain": "Docker Hub هو الـ Registry."
+    },
+    {
+     "id": "L6-007",
+     "lab": "Lab 6",
+     "type": "mcq",
+     "q": "What does the Docker client do?",
+     "options": [
+      "Sends your commands to the daemon",
+      "Stores images on Docker Hub",
+      "Runs nginx",
+      "Keeps data in volumes"
+     ],
+     "answer": 0,
+     "explain": "الـ client (أوامرك) يرسل الطلب إلى الـ daemon الذي يعمل داخل الـ VM."
+    },
+    {
+     "id": "L6-008",
+     "lab": "Lab 6",
+     "type": "mcq",
+     "q": "Why do we work from PowerShell over SSH instead of the VM console?",
+     "options": [
+      "The VM console can mistype symbols such as ' > |",
+      "SSH makes Docker faster",
+      "Docker only works over SSH",
+      "The console has no keyboard"
+     ],
+     "answer": 0,
+     "explain": "شاشة الـ VM قد تكتب الرموز ' > | بشكل خاطئ، لذلك نعمل من PowerShell عبر SSH."
+    },
+    {
+     "id": "L6-009",
+     "lab": "Lab 6",
+     "type": "command",
+     "q": "In the VM console, which command shows the VM's IP address?",
+     "options": [
+      "hostname -I",
+      "ip route del",
+      "docker ps",
+      "ls /home"
+     ],
+     "answer": 0,
+     "explain": "hostname -I يعرض عنوان IP للـ VM."
+    },
+    {
+     "id": "L6-010",
+     "lab": "Lab 6",
+     "type": "command",
+     "q": "From PowerShell on Windows, which command connects to the VM?",
+     "options": [
+      "ssh student@IP-ADDRESS",
+      "sudo docker run student",
+      "ssh IP-ADDRESS:8080",
+      "hostname -I student"
+     ],
+     "answer": 0,
+     "explain": "ssh student@IP-ADDRESS، اكتب yes عند السؤال، ثم كلمة المرور."
+    },
+    {
+     "id": "L6-011",
+     "lab": "Lab 6",
+     "type": "mcq",
+     "q": "How do you know you are inside the VM over SSH?",
+     "options": [
+      "You see the prompt student@ubuntu-lab:~$",
+      "You see Hello from Docker!",
+      "The browser opens",
+      "PowerShell closes"
+     ],
+     "answer": 0,
+     "explain": "عندما ترى student@ubuntu-lab:~$ فأنت داخل الـ VM."
+    },
+    {
+     "id": "L6-012",
+     "lab": "Lab 6",
+     "type": "mcq",
+     "q": "Which rule applies to every docker command in this lab?",
+     "options": [
+      "It starts with sudo",
+      "It starts with ssh",
+      "It must end with a dot",
+      "It must use -d"
+     ],
+     "answer": 0,
+     "explain": "كل أمر docker يبدأ بـ sudo، وإلا ستظهر permission denied ... docker.sock."
+    },
+    {
+     "id": "L6-013",
+     "lab": "Lab 6",
+     "type": "command",
+     "q": "Which command checks that Docker is installed and shows its version?",
+     "options": [
+      "sudo docker --version",
+      "sudo docker ps -a",
+      "sudo docker images",
+      "sudo docker logs"
+     ],
+     "answer": 0,
+     "explain": "sudo docker --version."
+    },
+    {
+     "id": "L6-014",
+     "lab": "Lab 6",
+     "type": "command",
+     "q": "Which command runs your first test container?",
+     "options": [
+      "sudo docker run hello-world",
+      "sudo docker pull nginx",
+      "sudo docker build -t hello .",
+      "sudo docker start hello-world"
+     ],
+     "answer": 0,
+     "explain": "sudo docker run hello-world: لا توجد صورة محلية، فيسحبها من Docker Hub ويشغلها."
+    },
+    {
+     "id": "L6-015",
+     "lab": "Lab 6",
+     "type": "mcq",
+     "q": "Which output confirms that hello-world worked?",
+     "options": [
+      "Hello from Docker!",
+      "password updated successfully",
+      "port is already allocated",
+      "STATUS: Exited"
+     ],
+     "answer": 0,
+     "explain": "ابحث عن Hello from Docker! (Screenshot 1)."
+    },
+    {
+     "id": "L6-016",
+     "lab": "Lab 6",
+     "type": "mcq",
+     "q": "The hello-world container exits right after printing. Why?",
+     "options": [
+      "A container lives only as long as its main process; this is normal",
+      "Docker crashed",
+      "You forgot sudo",
+      "The port is already allocated"
+     ],
+     "answer": 0,
+     "explain": "الحاوية تعيش طالما عمليتها الرئيسية تعمل. hello-world تطبع ثم تخرج، وهذا طبيعي."
+    },
+    {
+     "id": "L6-017",
+     "lab": "Lab 6",
+     "type": "mcq",
+     "q": "What is nginx:alpine?",
+     "options": [
+      "A small, fast version of the nginx web server",
+      "A Linux distribution for VMs",
+      "A Docker volume",
+      "A registry"
+     ],
+     "answer": 0,
+     "explain": "nginx:alpine نسخة صغيرة وسريعة من خادم الويب nginx."
+    },
+    {
+     "id": "L6-018",
+     "lab": "Lab 6",
+     "type": "command",
+     "q": "Which command downloads the nginx:alpine image without running it?",
+     "options": [
+      "sudo docker pull nginx:alpine",
+      "sudo docker run nginx:alpine",
+      "sudo docker images nginx:alpine",
+      "sudo docker build nginx:alpine"
+     ],
+     "answer": 0,
+     "explain": "docker pull يسحب الصورة فقط."
+    },
+    {
+     "id": "L6-019",
+     "lab": "Lab 6",
+     "type": "command",
+     "q": "Which command lists the local images?",
+     "options": [
+      "sudo docker images",
+      "sudo docker ps",
+      "sudo docker volume create",
+      "sudo docker logs"
+     ],
+     "answer": 0,
+     "explain": "docker images يعرض الصور المحلية."
+    },
+    {
+     "id": "L6-020",
+     "lab": "Lab 6",
+     "type": "command",
+     "q": "Run nginx:alpine in the background, named web1, with host port 8080 mapped to container port 80.",
+     "options": [
+      "sudo docker run -d --name web1 -p 8080:80 nginx:alpine",
+      "sudo docker run --name web1 -p 80:8080 nginx:alpine",
+      "sudo docker start -d web1 8080:80",
+      "sudo docker run -it web1 -p 8080 nginx"
+     ],
+     "answer": 0,
+     "explain": "-d خلفية، --name web1 الاسم، -p 8080:80 منفذ المضيف:منفذ الحاوية."
+    },
+    {
+     "id": "L6-021",
+     "lab": "Lab 6",
+     "type": "mcq",
+     "q": "What does the option -d mean in docker run?",
+     "options": [
+      "Run in the background (detached)",
+      "Delete the container when it finishes",
+      "Debug mode",
+      "Define a volume"
+     ],
+     "answer": 0,
+     "explain": "-d = detached، تشغيل في الخلفية."
+    },
+    {
+     "id": "L6-022",
+     "lab": "Lab 6",
+     "type": "mcq",
+     "q": "What does -p 8080:80 mean?",
+     "options": [
+      "Host port 8080 to container port 80",
+      "Container port 8080 to host port 80",
+      "80 containers on port 8080",
+      "Priority 8080"
+     ],
+     "answer": 0,
+     "explain": "الصيغة (host port):(container port). المنفذ 8080 في الـ VM يصل إلى المنفذ 80 داخل الحاوية."
+    },
+    {
+     "id": "L6-023",
+     "lab": "Lab 6",
+     "type": "command",
+     "q": "Which command shows the running containers?",
+     "options": [
+      "sudo docker ps",
+      "sudo docker images",
+      "sudo docker ps -a",
+      "sudo docker volume ls"
+     ],
+     "answer": 0,
+     "explain": "docker ps يعرض الحاويات العاملة فقط، و ps -a يعرض الكل."
+    },
+    {
+     "id": "L6-024",
+     "lab": "Lab 6",
+     "type": "mcq",
+     "q": "In docker ps, what shows that web1 is running?",
+     "options": [
+      "STATUS: Up",
+      "STATUS: Exited",
+      "PORTS: none",
+      "NAMES: nginx"
+     ],
+     "answer": 0,
+     "explain": "STATUS: Up تعني أن الحاوية تعمل."
+    },
+    {
+     "id": "L6-025",
+     "lab": "Lab 6",
+     "type": "mcq",
+     "q": "In docker ps, what does PORTS: 0.0.0.0:8080->80/tcp mean?",
+     "options": [
+      "Port 8080 of the VM reaches port 80 inside the container",
+      "Port 80 of the VM reaches port 8080 inside the container",
+      "The container is stopped",
+      "The image is 8080 MB"
+     ],
+     "answer": 0,
+     "explain": "منفذ 8080 في الـ VM يوصل إلى منفذ 80 داخل الحاوية."
+    },
+    {
+     "id": "L6-026",
+     "lab": "Lab 6",
+     "type": "mcq",
+     "q": "Which address do you open in the Windows browser to see web1?",
+     "options": [
+      "http://IP-ADDRESS:8080",
+      "http://localhost:80",
+      "http://IP-ADDRESS:22",
+      "http://docker.hub/web1"
+     ],
+     "answer": 0,
+     "explain": "http://IP-ADDRESS:8080 حيث العنوان من hostname -I، وكل طالب عنوانه مختلف."
+    },
+    {
+     "id": "L6-027",
+     "lab": "Lab 6",
+     "type": "mcq",
+     "q": "Why do you refresh the nginx page once?",
+     "options": [
+      "To create a request you will see in the logs",
+      "To restart the container",
+      "To free the port",
+      "To rebuild the image"
+     ],
+     "answer": 0,
+     "explain": "التحديث ينشئ طلباً يظهر في docker logs."
+    },
+    {
+     "id": "L6-028",
+     "lab": "Lab 6",
+     "type": "command",
+     "q": "You want a second nginx container, web2, running together with web1. Which command is correct?",
+     "options": [
+      "sudo docker run -d --name web2 -p 8082:80 nginx:alpine",
+      "sudo docker run -d --name web2 -p 8080:80 nginx:alpine",
+      "sudo docker run -d --name web1 -p 8082:80 nginx:alpine",
+      "sudo docker start web2 -p 8080"
+     ],
+     "answer": 0,
+     "explain": "منفذ مضيف مختلف (8082) واسم مختلف، فيعمل الاثنان معاً."
+    },
+    {
+     "id": "L6-029",
+     "lab": "Lab 6",
+     "type": "mcq",
+     "q": "What happens if two containers use the same host port?",
+     "options": [
+      "It fails with: port is already allocated",
+      "Both share the traffic",
+      "The second one uses the next port automatically",
+      "The first container stops"
+     ],
+     "answer": 0,
+     "explain": "يفشل بالرسالة port is already allocated. استخدم منفذاً آخر أو احذف الحاوية القديمة."
+    },
+    {
+     "id": "L6-030",
+     "lab": "Lab 6",
+     "type": "command",
+     "q": "Which command reads the log of web1?",
+     "options": [
+      "sudo docker logs web1",
+      "sudo docker exec web1 logs",
+      "sudo docker ps -a web1",
+      "sudo docker inspect logs"
+     ],
+     "answer": 0,
+     "explain": "docker logs web1 (حدّث المتصفح أولاً)."
+    },
+    {
+     "id": "L6-031",
+     "lab": "Lab 6",
+     "type": "command",
+     "q": "Which command opens a shell inside web1?",
+     "options": [
+      "sudo docker exec -it web1 sh",
+      "sudo docker run -it web1",
+      "sudo docker start -it web1",
+      "ssh web1"
+     ],
+     "answer": 0,
+     "explain": "docker exec -it web1 sh، ثم جرّب ls /usr/share/nginx/html، ثم exit."
+    },
+    {
+     "id": "L6-032",
+     "lab": "Lab 6",
+     "type": "mcq",
+     "q": "Inside web1's shell, which folder do you list to see nginx's web files?",
+     "options": [
+      "/usr/share/nginx/html",
+      "/home/student",
+      "/etc/machine-id",
+      "/data"
+     ],
+     "answer": 0,
+     "explain": "ls /usr/share/nginx/html."
+    },
+    {
+     "id": "L6-033",
+     "lab": "Lab 6",
+     "type": "command",
+     "q": "Which command stops web1?",
+     "options": [
+      "sudo docker stop web1",
+      "sudo docker rm web1",
+      "sudo docker kill web1 -a",
+      "sudo docker ps -a web1"
+     ],
+     "answer": 0,
+     "explain": "docker stop web1."
+    },
+    {
+     "id": "L6-034",
+     "lab": "Lab 6",
+     "type": "mcq",
+     "q": "After docker stop web1, what do ps and ps -a show?",
+     "options": [
+      "ps shows nothing; ps -a shows web1 as Exited",
+      "Both show web1 as Up",
+      "ps shows web1 as Exited; ps -a shows nothing",
+      "Both show nothing"
+     ],
+     "answer": 0,
+     "explain": "ps يعرض العاملة فقط (لا شيء)، ps -a يعرض الكل ومنها web1 بحالة Exited."
+    },
+    {
+     "id": "L6-035",
+     "lab": "Lab 6",
+     "type": "command",
+     "q": "Which command starts web1 again after it was stopped?",
+     "options": [
+      "sudo docker start web1",
+      "sudo docker run web1",
+      "sudo docker pull web1",
+      "sudo docker build web1"
+     ],
+     "answer": 0,
+     "explain": "docker start web1 يعيد تشغيل الحاوية الموجودة."
+    },
+    {
+     "id": "L6-036",
+     "lab": "Lab 6",
+     "type": "command",
+     "q": "Which command force-removes web1?",
+     "options": [
+      "sudo docker rm -f web1",
+      "sudo docker rmi web1",
+      "sudo docker stop -f web1",
+      "sudo docker volume rm web1"
+     ],
+     "answer": 0,
+     "explain": "docker rm -f web1 (أضف web2 إن أنشأتها). rmi لحذف الصور وليس الحاويات."
+    },
+    {
+     "id": "L6-037",
+     "lab": "Lab 6",
+     "type": "mcq",
+     "q": "In a Dockerfile, what does FROM nginx:alpine do?",
+     "options": [
+      "Sets the base image to start from",
+      "Copies index.html into the image",
+      "Runs the container",
+      "Opens port 8080"
+     ],
+     "answer": 0,
+     "explain": "FROM: الصورة الأساسية التي نبدأ منها."
+    },
+    {
+     "id": "L6-038",
+     "lab": "Lab 6",
+     "type": "mcq",
+     "q": "In a Dockerfile, what does COPY index.html /usr/share/nginx/html/index.html do?",
+     "options": [
+      "Copies your file into the image",
+      "Downloads nginx",
+      "Creates a volume",
+      "Starts the web server on port 80"
+     ],
+     "answer": 0,
+     "explain": "COPY: ينسخ ملفك إلى داخل الصورة، في مجلد صفحات nginx."
+    },
+    {
+     "id": "L6-039",
+     "lab": "Lab 6",
+     "type": "command",
+     "q": "Which command builds an image named mysite with tag v1 from the current folder?",
+     "options": [
+      "sudo docker build -t mysite:v1 .",
+      "sudo docker run -t mysite:v1",
+      "sudo docker build mysite v1",
+      "sudo docker pull mysite:v1 ."
+     ],
+     "answer": 0,
+     "explain": "docker build -t mysite:v1 . — الـ -t يسمي الصورة والوسم، والنقطة تعني المجلد الحالي."
+    },
+    {
+     "id": "L6-040",
+     "lab": "Lab 6",
+     "type": "mcq",
+     "q": "In docker build -t mysite:v1 . what does the final dot mean?",
+     "options": [
+      "Build from the current folder",
+      "End of command",
+      "Use the latest tag",
+      "Build all images"
+     ],
+     "answer": 0,
+     "explain": "النقطة = ابنِ من المجلد الحالي."
+    },
+    {
+     "id": "L6-041",
+     "lab": "Lab 6",
+     "type": "mcq",
+     "q": "In docker build -t mysite:v1 . what does -t mysite:v1 mean?",
+     "options": [
+      "Names the image mysite with tag v1",
+      "Runs it in a terminal",
+      "Sets a timeout of v1",
+      "Tags the container web1"
+     ],
+     "answer": 0,
+     "explain": "-t يعطي الصورة اسم mysite ووسم v1."
+    },
+    {
+     "id": "L6-042",
+     "lab": "Lab 6",
+     "type": "mcq",
+     "q": "The build shows a DEPRECATED warning. What should you do?",
+     "options": [
+      "Nothing; it is harmless and the build still succeeds",
+      "Reinstall Docker",
+      "Delete the Dockerfile",
+      "Use a different host port"
+     ],
+     "answer": 0,
+     "explain": "التحذير غير ضار، والبناء ينجح."
+    },
+    {
+     "id": "L6-043",
+     "lab": "Lab 6",
+     "type": "command",
+     "q": "Which command runs your own image as site1 on host port 8081?",
+     "options": [
+      "sudo docker run -d --name site1 -p 8081:80 mysite:v1",
+      "sudo docker run -d --name mysite:v1 -p 80:8081 site1",
+      "sudo docker start site1 -p 8081:80",
+      "sudo docker build -d site1 -p 8081:80"
+     ],
+     "answer": 0,
+     "explain": "ثم افتح http://IP-ADDRESS:8081 لترى صفحتك باسمك."
+    },
+    {
+     "id": "L6-044",
+     "lab": "Lab 6",
+     "type": "mcq",
+     "q": "Why did the build of mysite:v1 take only seconds?",
+     "options": [
+      "Every line is a read-only, shared layer, and Docker reuses a layer it already has",
+      "Docker skipped the COPY line",
+      "The image was downloaded from Docker Hub",
+      "Builds are always instant"
+     ],
+     "answer": 0,
+     "explain": "كل سطر طبقة (layer) للقراءة فقط ومشتركة، و Docker يعيد استخدام الطبقة الموجودة (nginx:alpine)."
+    },
+    {
+     "id": "L6-045",
+     "lab": "Lab 6",
+     "type": "mcq",
+     "q": "In the image mysite:v1, which layer comes from which Dockerfile line?",
+     "options": [
+      "Layer 1: nginx:alpine (FROM); Layer 2: your index.html (COPY)",
+      "Layer 1: index.html; Layer 2: nginx:alpine",
+      "Only one layer exists",
+      "Layer 1: the volume; Layer 2: the container"
+     ],
+     "answer": 0,
+     "explain": "FROM ← الطبقة 1، و COPY ← الطبقة 2."
+    },
+    {
+     "id": "L6-046",
+     "lab": "Lab 6",
+     "type": "command",
+     "q": "Which command creates a volume named mydata?",
+     "options": [
+      "sudo docker volume create mydata",
+      "sudo docker run -v mydata",
+      "sudo docker create mydata",
+      "sudo docker volume rm mydata"
+     ],
+     "answer": 0,
+     "explain": "docker volume create mydata."
+    },
+    {
+     "id": "L6-047",
+     "lab": "Lab 6",
+     "type": "mcq",
+     "q": "What does --rm do in docker run?",
+     "options": [
+      "Deletes the container when it finishes",
+      "Removes the image",
+      "Removes the volume",
+      "Runs in the background"
+     ],
+     "answer": 0,
+     "explain": "--rm يحذف الحاوية عندما تنتهي."
+    },
+    {
+     "id": "L6-048",
+     "lab": "Lab 6",
+     "type": "mcq",
+     "q": "What does -v mydata:/data do?",
+     "options": [
+      "Attaches the volume mydata at /data inside the container",
+      "Shows the version of mydata",
+      "Copies /data to the host",
+      "Creates an image named data"
+     ],
+     "answer": 0,
+     "explain": "-v mydata:/data يربط الـ volume عند /data داخل الحاوية."
+    },
+    {
+     "id": "L6-049",
+     "lab": "Lab 6",
+     "type": "command",
+     "q": "Which command reads a.txt from the volume in a new temporary container?",
+     "options": [
+      "sudo docker run --rm -v mydata:/data alpine cat /data/a.txt",
+      "sudo docker cat mydata/a.txt",
+      "sudo docker exec mydata cat a.txt",
+      "sudo docker logs mydata"
+     ],
+     "answer": 0,
+     "explain": "حاوية جديدة تربط نفس الـ volume وتقرأ الملف، فيظهر hello رغم حذف الحاوية الأولى."
+    },
+    {
+     "id": "L6-050",
+     "lab": "Lab 6",
+     "type": "mcq",
+     "q": "What happens to data inside a container that is deleted without a volume?",
+     "options": [
+      "It disappears with the container",
+      "It is saved on Docker Hub",
+      "It moves to the image",
+      "It stays in /data forever"
+     ],
+     "answer": 0,
+     "explain": "بدون volume تختفي البيانات مع الحاوية. الـ volume يعيش مستقلاً على المضيف وأي حاوية تربطه."
+    },
+    {
+     "id": "L6-051",
+     "lab": "Lab 6",
+     "type": "mcq",
+     "q": "Where does a Docker volume live?",
+     "options": [
+      "On the host, on its own",
+      "Inside the image layers",
+      "On Docker Hub",
+      "Inside one container only"
+     ],
+     "answer": 0,
+     "explain": "الـ volume يعيش على المضيف مستقلاً عن الحاويات."
+    },
+    {
+     "id": "L6-052",
+     "lab": "Lab 6",
+     "type": "mcq",
+     "q": "In cleanup, why must you run docker container prune -f before removing the hello-world image?",
+     "options": [
+      "hello-world cannot be removed while its stopped container still exists",
+      "prune downloads hello-world again",
+      "prune removes volumes only",
+      "It is not needed"
+     ],
+     "answer": 0,
+     "explain": "لا يمكن حذف صورة hello-world طالما حاويتها المتوقفة موجودة، لذلك prune أولاً."
+    },
+    {
+     "id": "L6-053",
+     "lab": "Lab 6",
+     "type": "command",
+     "q": "Which command removes the images mysite:v1, nginx:alpine, alpine, and hello-world?",
+     "options": [
+      "sudo docker rmi mysite:v1 nginx:alpine alpine hello-world",
+      "sudo docker rm -f mysite:v1 nginx:alpine",
+      "sudo docker volume rm mysite:v1",
+      "sudo docker prune images"
+     ],
+     "answer": 0,
+     "explain": "rmi لحذف الصور، و rm لحذف الحاويات."
+    },
+    {
+     "id": "L6-054",
+     "lab": "Lab 6",
+     "type": "command",
+     "q": "Which command removes all stopped containers?",
+     "options": [
+      "sudo docker container prune -f",
+      "sudo docker rmi -f",
+      "sudo docker stop all",
+      "sudo docker volume prune"
+     ],
+     "answer": 0,
+     "explain": "docker container prune -f."
+    },
+    {
+     "id": "L6-055",
+     "lab": "Lab 6",
+     "type": "mcq",
+     "q": "You get \"permission denied ... docker.sock\". What is the fix?",
+     "options": [
+      "You forgot sudo at the start of the command",
+      "Use another host port",
+      "Run docker rm -f",
+      "Reinstall Ubuntu"
+     ],
+     "answer": 0,
+     "explain": "نسيت sudo."
+    },
+    {
+     "id": "L6-056",
+     "lab": "Lab 6",
+     "type": "command",
+     "q": "You get \"Cannot connect to the Docker daemon\". Which command fixes it?",
+     "options": [
+      "sudo systemctl start docker",
+      "sudo docker start daemon",
+      "sudo docker run daemon",
+      "ssh docker"
+     ],
+     "answer": 0,
+     "explain": "sudo systemctl start docker لتشغيل خدمة Docker."
+    },
+    {
+     "id": "L6-057",
+     "lab": "Lab 6",
+     "type": "mcq",
+     "q": "You get \"name is already in use\". What is the fix?",
+     "options": [
+      "sudo docker rm -f NAME, then run again",
+      "Use sudo",
+      "Restart the VM",
+      "Pull the image again"
+     ],
+     "answer": 0,
+     "explain": "احذف الحاوية القديمة بنفس الاسم ثم شغّل مجدداً."
+    },
+    {
+     "id": "L6-058",
+     "lab": "Lab 6",
+     "type": "mcq",
+     "q": "Symbols are typed wrong in the VM. What is the fix?",
+     "options": [
+      "Use SSH from PowerShell, and the ENG US keyboard layout",
+      "Use docker exec",
+      "Rebuild the image",
+      "Use a different port"
+     ],
+     "answer": 0,
+     "explain": "استخدم SSH من PowerShell وتخطيط لوحة المفاتيح ENG US."
+    },
+    {
+     "id": "L6-059",
+     "lab": "Lab 6",
+     "type": "mcq",
+     "q": "The image pull is very slow. What does the lab suggest?",
+     "options": [
+      "Wait, or ask for pre-downloaded images",
+      "Remove sudo",
+      "Use port 8082",
+      "Delete the volume"
+     ],
+     "answer": 0,
+     "explain": "انتظر، أو اطلب صوراً محمّلة مسبقاً."
+    },
+    {
+     "id": "L6-060",
+     "lab": "Lab 6",
+     "type": "tf",
+     "q": "docker ps shows all containers, including stopped ones.",
+     "answer": false,
+     "explain": "خطأ. ps يعرض العاملة فقط، و ps -a يعرض الكل بما فيها المتوقفة."
+    },
+    {
+     "id": "L6-061",
+     "lab": "Lab 6",
+     "type": "tf",
+     "q": "Containers are deleted with their data unless you use a volume.",
+     "answer": true,
+     "explain": "صحيح."
+    },
+    {
+     "id": "L6-062",
+     "lab": "Lab 6",
+     "type": "tf",
+     "q": "Two containers can both use host port 8080 at the same time.",
+     "answer": false,
+     "explain": "خطأ. يظهر port is already allocated. استخدم منفذاً مختلفاً مثل 8082."
+    },
+    {
+     "id": "L6-063",
+     "lab": "Lab 6",
+     "type": "tf",
+     "q": "Image layers are read-only and shared between images.",
+     "answer": true,
+     "explain": "صحيح، ولهذا يعيد Docker استخدام الطبقات ويكون البناء سريعاً."
+    },
+    {
+     "id": "L6-064",
+     "lab": "Lab 6",
+     "type": "tf",
+     "q": "If an image is not found locally, docker run pulls it from Docker Hub.",
+     "answer": true,
+     "explain": "صحيح، هذا ما حصل مع hello-world."
+    },
+    {
+     "id": "L6-065",
+     "lab": "Lab 6",
+     "type": "tf",
+     "q": "A container carries a whole guest operating system, like a VM.",
+     "answer": false,
+     "explain": "خطأ. الحاوية تشارك kernel المضيف، أما الـ VM فتحمل نظام تشغيل كاملاً."
+    },
+    {
+     "id": "L6-066",
+     "lab": "Lab 6",
+     "type": "tf",
+     "q": "The DEPRECATED warning during docker build means the build failed.",
+     "answer": false,
+     "explain": "خطأ. التحذير غير ضار والبناء ينجح."
+    },
+    {
+     "id": "L6-067",
+     "lab": "Lab 6",
+     "type": "tf",
+     "q": "docker rm -f removes a container even if it is running.",
+     "answer": true,
+     "explain": "صحيح، -f = force."
+    },
+    {
+     "id": "L6-068",
+     "lab": "Lab 6",
+     "type": "tf",
+     "q": "You should finish the lab with the cleanup so the next student starts clean.",
+     "answer": true,
+     "explain": "صحيح، هذه من تحذيرات المختبر."
+    },
+    {
+     "id": "L6-069",
+     "lab": "Lab 6",
+     "type": "tf",
+     "q": "The Docker daemon runs on your Windows PC in this lab.",
+     "answer": false,
+     "explain": "خطأ. الـ daemon يعمل داخل الـ VM (ubuntu-lab)، وأنت تتصل عبر SSH."
+    },
+    {
+     "id": "L6-070",
+     "lab": "Lab 6",
+     "type": "order",
+     "q": "Order what happens behind the scenes of sudo docker run hello-world.",
+     "steps": [
+      "The client contacts the daemon",
+      "The image is pulled from Docker Hub (not found locally)",
+      "A new container is created from the image and started",
+      "The output is streamed to your terminal, then the container exits"
+     ],
+     "explain": "الخطوات الأربع كما في شريحة What Happened Behind the Scenes."
+    },
+    {
+     "id": "L6-071",
+     "lab": "Lab 6",
+     "type": "order",
+     "q": "Order the commands of Part 2 (nginx).",
+     "steps": [
+      "sudo docker pull nginx:alpine",
+      "sudo docker images",
+      "sudo docker run -d --name web1 -p 8080:80 nginx:alpine",
+      "sudo docker ps",
+      "Open http://IP-ADDRESS:8080 in the browser"
+     ],
+     "explain": "سحب ← عرض الصور ← تشغيل ← التحقق ← فتح الصفحة."
+    },
+    {
+     "id": "L6-072",
+     "lab": "Lab 6",
+     "type": "order",
+     "q": "Order the commands of Part 4 (your own image).",
+     "steps": [
+      "mkdir mysite",
+      "cd mysite",
+      "echo '<h1>Hello from my container - YOUR NAME</h1>' > index.html",
+      "printf 'FROM nginx:alpine\\nCOPY index.html /usr/share/nginx/html/index.html\\n' > Dockerfile",
+      "cat Dockerfile",
+      "sudo docker build -t mysite:v1 .",
+      "sudo docker run -d --name site1 -p 8081:80 mysite:v1"
+     ],
+     "explain": "المجلد ← الصفحة ← الـ Dockerfile ← المراجعة ← البناء ← التشغيل."
+    },
+    {
+     "id": "L6-073",
+     "lab": "Lab 6",
+     "type": "order",
+     "q": "Order the commands of Part 5 (volumes).",
+     "steps": [
+      "sudo docker volume create mydata",
+      "sudo docker run --rm -v mydata:/data alpine sh -c \"echo hello > /data/a.txt\"",
+      "sudo docker run --rm -v mydata:/data alpine cat /data/a.txt"
+     ],
+     "explain": "إنشاء الـ volume ← حاوية تكتب ثم تُحذف ← حاوية أخرى تقرأ فيظهر hello."
+    },
+    {
+     "id": "L6-074",
+     "lab": "Lab 6",
+     "type": "order",
+     "q": "Order the cleanup commands.",
+     "steps": [
+      "sudo docker rm -f site1",
+      "sudo docker container prune -f",
+      "sudo docker volume rm mydata",
+      "sudo docker rmi mysite:v1 nginx:alpine alpine hello-world",
+      "sudo docker ps -a",
+      "sudo docker images"
+     ],
+     "explain": "prune قبل rmi لأن hello-world لا تُحذف وحاويتها المتوقفة موجودة."
+    },
+    {
+     "id": "L6-075",
+     "lab": "Lab 6",
+     "type": "order",
+     "q": "Order the steps to connect to the VM over SSH.",
+     "steps": [
+      "In the VM console run: hostname -I",
+      "Open PowerShell on Windows (not inside the VM)",
+      "Run: ssh student@IP-ADDRESS",
+      "Type yes when asked, then the password",
+      "See the prompt student@ubuntu-lab:~$"
+     ],
+     "explain": "معرفة العنوان ← PowerShell ← ssh ← yes وكلمة المرور ← الـ prompt."
+    },
+    {
+     "id": "L6-076",
+     "lab": "Lab 6",
+     "type": "order",
+     "q": "Order the Part 3 commands as in the lab table.",
+     "steps": [
+      "sudo docker logs web1",
+      "sudo docker exec -it web1 sh",
+      "sudo docker stop web1",
+      "sudo docker ps / ps -a",
+      "sudo docker start web1",
+      "sudo docker rm -f web1"
+     ],
+     "explain": "السجل ← الدخول ← الإيقاف ← العرض ← التشغيل ← الحذف."
+    },
+    {
+     "id": "L6-077",
+     "lab": "Lab 6",
+     "type": "compare",
+     "q": "Compare a Docker image and a Docker container.",
+     "a": "Image",
+     "b": "Container",
+     "rows": [
+      {
+       "c": "What it is",
+       "a": "The recipe",
+       "b": "A running copy of an image"
+      },
+      {
+       "c": "Writable?",
+       "a": "Read-only",
+       "b": "Runs a process; its data is lost when deleted (unless a volume is used)"
+      },
+      {
+       "c": "Example in the lab",
+       "a": "nginx:alpine, mysite:v1",
+       "b": "web1, site1"
+      }
+     ],
+     "model": "An image is the read-only recipe (for example nginx:alpine or mysite:v1). A container is a running copy of an image (for example web1 or site1); it lives as long as its main process and its data is lost when it is deleted unless a volume is used.",
+     "explain": "سؤال المراجعة رقم 1 في Lab 6."
+    },
+    {
+     "id": "L6-078",
+     "lab": "Lab 6",
+     "type": "compare",
+     "q": "Compare virtual machines and containers.",
+     "a": "Virtual machine",
+     "b": "Container",
+     "rows": [
+      {
+       "c": "Operating system",
+       "a": "Carries a whole guest OS",
+       "b": "Shares the host's kernel"
+      },
+      {
+       "c": "Runs on",
+       "a": "Hypervisor (VMware)",
+       "b": "Docker Engine"
+      },
+      {
+       "c": "Size and start",
+       "a": "Bigger, slower to start",
+       "b": "Smaller, starts in seconds"
+      }
+     ],
+     "model": "A VM carries a whole guest operating system and runs on a hypervisor such as VMware, so it is bigger and slower. A container contains only the app and its libraries and shares the host's kernel through Docker Engine, so it is smaller and starts in seconds.",
+     "explain": "سؤال المراجعة رقم 6."
+    },
+    {
+     "id": "L6-079",
+     "lab": "Lab 6",
+     "type": "compare",
+     "q": "Compare docker ps and docker ps -a.",
+     "a": "docker ps",
+     "b": "docker ps -a",
+     "rows": [
+      {
+       "c": "Shows",
+       "a": "Running containers only",
+       "b": "All containers, including stopped"
+      },
+      {
+       "c": "After docker stop web1",
+       "a": "Shows nothing",
+       "b": "Shows web1 as Exited"
+      }
+     ],
+     "model": "docker ps lists running containers only, so after stopping web1 it shows nothing. docker ps -a lists all containers including stopped ones, so it shows web1 as Exited.",
+     "explain": "سؤال المراجعة رقم 3."
+    },
+    {
+     "id": "L6-080",
+     "lab": "Lab 6",
+     "type": "compare",
+     "q": "Compare docker stop and docker rm -f.",
+     "a": "docker stop web1",
+     "b": "docker rm -f web1",
+     "rows": [
+      {
+       "c": "Effect",
+       "a": "Stops the container; it still exists",
+       "b": "Force-removes the container"
+      },
+      {
+       "c": "In docker ps -a",
+       "a": "web1 shows as Exited",
+       "b": "web1 is gone"
+      },
+      {
+       "c": "Can you docker start it again?",
+       "a": "Yes",
+       "b": "No, run a new one"
+      }
+     ],
+     "model": "docker stop stops the container but keeps it, so ps -a shows it as Exited and docker start can run it again. docker rm -f force-removes it (even if running), so it disappears from ps -a.",
+     "explain": "stop = إيقاف، rm = حذف."
+    },
+    {
+     "id": "L6-081",
+     "lab": "Lab 6",
+     "type": "compare",
+     "q": "Compare keeping data with a volume and without a volume.",
+     "a": "With a volume",
+     "b": "Without a volume",
+     "rows": [
+      {
+       "c": "Where data lives",
+       "a": "In the volume on the host, on its own",
+       "b": "Inside the container"
+      },
+      {
+       "c": "After the container is deleted",
+       "a": "Data stays; another container can read it",
+       "b": "Data disappears with the container"
+      }
+     ],
+     "model": "With a volume (for example -v mydata:/data) the data lives on the host on its own, so after the first container is deleted a new container can still read a.txt. Without a volume, data inside a container disappears when the container is deleted.",
+     "explain": "سؤال المراجعة رقم 4."
+    },
+    {
+     "id": "L6-082",
+     "lab": "Lab 6",
+     "type": "compare",
+     "q": "Compare the two Dockerfile lines FROM and COPY.",
+     "a": "FROM nginx:alpine",
+     "b": "COPY index.html /usr/share/nginx/html/index.html",
+     "rows": [
+      {
+       "c": "Job",
+       "a": "The base image to start from",
+       "b": "Copies your file into the image"
+      },
+      {
+       "c": "Layer",
+       "a": "Layer 1: nginx:alpine",
+       "b": "Layer 2: your index.html"
+      }
+     ],
+     "model": "FROM nginx:alpine sets the base image to start from (layer 1). COPY index.html /usr/share/nginx/html/index.html copies your page into nginx's web folder inside the image (layer 2).",
+     "explain": "سؤال المراجعة رقم 5."
+    },
+    {
+     "id": "L6-083",
+     "lab": "Lab 6",
+     "type": "compare",
+     "q": "Compare the run options -d and --rm.",
+     "a": "-d",
+     "b": "--rm",
+     "rows": [
+      {
+       "c": "Meaning",
+       "a": "Run in the background (detached)",
+       "b": "Delete the container when it finishes"
+      },
+      {
+       "c": "Used in the lab with",
+       "a": "web1, web2, site1 (nginx servers)",
+       "b": "The short alpine containers in Part 5"
+      }
+     ],
+     "model": "-d runs the container in the background (detached), as with the nginx servers web1 and site1. --rm deletes the container automatically when it finishes, as with the short alpine containers that write and read the volume.",
+     "explain": "-d للخدمات الدائمة، --rm للمهام القصيرة."
+    },
+    {
+     "id": "L6-084",
+     "lab": "Lab 6",
+     "type": "compare",
+     "q": "Compare -p 8080:80 for web1 and -p 8082:80 for web2.",
+     "a": "web1 (-p 8080:80)",
+     "b": "web2 (-p 8082:80)",
+     "rows": [
+      {
+       "c": "Host port",
+       "a": "8080",
+       "b": "8082"
+      },
+      {
+       "c": "Browser address",
+       "a": "http://IP-ADDRESS:8080",
+       "b": "http://IP-ADDRESS:8082"
+      }
+     ],
+     "model": "Both containers listen on port 80 inside, but they use different host ports (8080 and 8082), so both work together. Using the same host port twice fails with: port is already allocated.",
+     "explain": "سؤال المراجعة رقم 2."
+    }
+   ]
+  }
+ ]
+}
