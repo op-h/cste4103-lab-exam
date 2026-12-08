@@ -8,6 +8,170 @@
    "title": "Lab 1",
    "name": "Exploring Cloud Hosting Platforms",
    "nameAr": "استكشاف منصات الاستضافة السحابية",
+   "commands": [
+    {
+     "g": "AWS Console",
+     "k": "term",
+     "cmd": "EC2",
+     "d": "الخوادم الافتراضية (Compute)"
+    },
+    {
+     "g": "AWS Console",
+     "k": "term",
+     "cmd": "S3",
+     "d": "التخزين الكائني (Object Storage)"
+    },
+    {
+     "g": "AWS Console",
+     "k": "term",
+     "cmd": "VPC",
+     "d": "الشبكات (Networking)"
+    },
+    {
+     "g": "AWS Console",
+     "k": "term",
+     "cmd": "IAM",
+     "d": "الهوية والصلاحيات"
+    },
+    {
+     "g": "AWS Console",
+     "k": "term",
+     "cmd": "Billing Dashboard",
+     "d": "تتبع التكلفة لحظياً وتنبيهات Free Tier"
+    },
+    {
+     "g": "AWS Console",
+     "k": "term",
+     "cmd": "Region selector (top-right)",
+     "d": "كل مورد يعيش في منطقة جغرافية تختارها"
+    },
+    {
+     "g": "AWS Console",
+     "k": "term",
+     "cmd": "Search bar",
+     "d": "الوصول المباشر لأي خدمة من 200+ خدمة بالاسم"
+    },
+    {
+     "g": "Azure Portal",
+     "k": "term",
+     "cmd": "Virtual Machines",
+     "d": "الخوادم الافتراضية"
+    },
+    {
+     "g": "Azure Portal",
+     "k": "term",
+     "cmd": "Resource Groups",
+     "d": "تجميع الموارد المرتبطة (VM + storage + network) كوحدة واحدة"
+    },
+    {
+     "g": "Azure Portal",
+     "k": "term",
+     "cmd": "Storage Accounts (Blob)",
+     "d": "التخزين الكائني"
+    },
+    {
+     "g": "Azure Portal",
+     "k": "term",
+     "cmd": "Microsoft Entra ID",
+     "d": "الهوية والصلاحيات"
+    },
+    {
+     "g": "Azure Portal",
+     "k": "term",
+     "cmd": "Cost Management + Billing",
+     "d": "الميزانيات والتنبيهات وتتبع الرصيد المجاني"
+    },
+    {
+     "g": "Azure Portal",
+     "k": "term",
+     "cmd": "Directory switcher (top bar)",
+     "d": "التنقل بين الـ tenants التنظيمية"
+    },
+    {
+     "g": "Google Cloud Console",
+     "k": "term",
+     "cmd": "Compute Engine",
+     "d": "الخوادم الافتراضية"
+    },
+    {
+     "g": "Google Cloud Console",
+     "k": "term",
+     "cmd": "Cloud Storage",
+     "d": "التخزين الكائني"
+    },
+    {
+     "g": "Google Cloud Console",
+     "k": "term",
+     "cmd": "VPC Network",
+     "d": "الشبكات"
+    },
+    {
+     "g": "Google Cloud Console",
+     "k": "term",
+     "cmd": "Cloud IAM",
+     "d": "الهوية والصلاحيات"
+    },
+    {
+     "g": "Google Cloud Console",
+     "k": "term",
+     "cmd": "Project selector",
+     "d": "كل شيء ينتمي إلى Project (يشبه Resource Group في Azure)"
+    },
+    {
+     "g": "Google Cloud Console",
+     "k": "term",
+     "cmd": "Cloud Shell",
+     "d": "طرفية مجانية في المتصفح بلا إعداد محلي"
+    },
+    {
+     "g": "Google Cloud Console",
+     "k": "term",
+     "cmd": "Navigation menu ☰ (top-left)",
+     "d": "قائمة قابلة للبحث والطي لكل المنتجات"
+    },
+    {
+     "g": "Entry instances",
+     "k": "term",
+     "cmd": "AWS t3.micro — 2 vCPU / 1 GiB",
+     "d": "~$0.0104/hr (~$7.59/mo) · Free: 750 hrs/mo لمدة 12 شهراً"
+    },
+    {
+     "g": "Entry instances",
+     "k": "term",
+     "cmd": "Azure B1s — 1 vCPU / 1 GiB",
+     "d": "~$0.0104/hr (~$7.59/mo) · Free: 750 hrs/mo لمدة 12 شهراً + $200 لمدة 30 يوماً"
+    },
+    {
+     "g": "Entry instances",
+     "k": "term",
+     "cmd": "GCP e2-micro — 2 vCPU / 1 GiB",
+     "d": "~$0.0084/hr (~$6.11/mo) · Always Free (مناطق أمريكية) + $300 لمدة 90 يوماً"
+    },
+    {
+     "g": "Entry instances",
+     "k": "term",
+     "cmd": "DigitalOcean Basic Droplet — 1 vCPU / 1 GB",
+     "d": "$6.00/mo ثابت · لا Free Tier دائم"
+    },
+    {
+     "g": "Pricing models",
+     "k": "term",
+     "cmd": "On-Demand",
+     "d": "بالساعة/الثانية، بلا التزام، الأغلى بالساعة ← مختبرات واختبار"
+    },
+    {
+     "g": "Pricing models",
+     "k": "term",
+     "cmd": "Reserved / Committed",
+     "d": "التزام 1 أو 3 سنوات، خصم 30–60% ← إنتاج ثابت"
+    },
+    {
+     "g": "Pricing models",
+     "k": "term",
+     "cmd": "Spot",
+     "d": "خصم حتى 90%، يمكن سحبه بإشعار قصير ← Batch قابل للمقاطعة"
+    }
+   ],
    "questions": [
     {
      "id": "L1-001",
@@ -816,6 +980,146 @@
    "title": "Lab 2",
    "name": "Hosting Specs and Pricing",
    "nameAr": "مواصفات الاستضافة والتسعير",
+   "commands": [
+    {
+     "g": "Pricing calculators",
+     "k": "term",
+     "cmd": "calculator.aws",
+     "d": "AWS ← أضف خدمة EC2 instance"
+    },
+    {
+     "g": "Pricing calculators",
+     "k": "term",
+     "cmd": "azure.microsoft.com/pricing/calculator",
+     "d": "Azure ← أضف خدمة Virtual Machines"
+    },
+    {
+     "g": "Pricing calculators",
+     "k": "term",
+     "cmd": "cloud.google.com/products/calculator",
+     "d": "Google Cloud ← أضف خدمة Compute Engine"
+    },
+    {
+     "g": "Student portal spec",
+     "k": "term",
+     "cmd": "2 vCPU · 4 GB · 50 GB SSD · 500 GB out · Linux · 730 h",
+     "d": "متطلبات السيناريو (730 ساعة = تشغيل 24/7 لشهر)"
+    },
+    {
+     "g": "Instance families (AWS / Azure / GCP)",
+     "k": "term",
+     "cmd": "General purpose: M,T / D,B / E2,N2",
+     "d": "خوادم ويب، قواعد بيانات صغيرة، تطوير واختبار"
+    },
+    {
+     "g": "Instance families (AWS / Azure / GCP)",
+     "k": "term",
+     "cmd": "Compute optimized: C / F / C2",
+     "d": "Batch، ترميز، خوادم ألعاب"
+    },
+    {
+     "g": "Instance families (AWS / Azure / GCP)",
+     "k": "term",
+     "cmd": "Memory optimized: R / E / M2",
+     "d": "Caches في الذاكرة، قواعد بيانات كبيرة، تحليلات"
+    },
+    {
+     "g": "Instance families (AWS / Azure / GCP)",
+     "k": "term",
+     "cmd": "Storage optimized: I,D / L / Z3",
+     "d": "قواعد بيانات بـ IOPS عالية، مستودعات بيانات"
+    },
+    {
+     "g": "Instance families (AWS / Azure / GCP)",
+     "k": "term",
+     "cmd": "GPU / accelerated: P,G / N / A2,G2",
+     "d": "تعلم الآلة، Rendering"
+    },
+    {
+     "g": "Hidden costs",
+     "k": "term",
+     "cmd": "Data egress",
+     "d": "الخارج يُحاسب، الداخل مجاني غالباً"
+    },
+    {
+     "g": "Hidden costs",
+     "k": "term",
+     "cmd": "Public IP addresses",
+     "d": "بعض المزودين يحاسبون على IP ثابت أو مستخدم"
+    },
+    {
+     "g": "Hidden costs",
+     "k": "term",
+     "cmd": "Snapshots and backups",
+     "d": "كل نسخة تستهلك تخزيناً مدفوعاً"
+    },
+    {
+     "g": "Hidden costs",
+     "k": "term",
+     "cmd": "Load balancer",
+     "d": "بالساعة + حسب البيانات المعالجة"
+    },
+    {
+     "g": "Hidden costs",
+     "k": "term",
+     "cmd": "Monitoring and logs",
+     "d": "استيعاب وحفظ السجلات يتراكم بسرعة"
+    },
+    {
+     "g": "Hidden costs",
+     "k": "term",
+     "cmd": "Support plans",
+     "d": "نسبة مئوية من الإنفاق"
+    },
+    {
+     "g": "Hidden costs",
+     "k": "term",
+     "cmd": "Licenses",
+     "d": "Windows و SQL Server ترفع السعر بالساعة"
+    },
+    {
+     "g": "Hidden costs",
+     "k": "term",
+     "cmd": "Idle resources",
+     "d": "VM أو قرص منسي يستمر بالفوترة حتى يُحذف"
+    },
+    {
+     "g": "Security checks",
+     "k": "term",
+     "cmd": "Region and residency",
+     "d": "أين ستكون البيانات فعلياً، وهل هذا مسموح؟"
+    },
+    {
+     "g": "Security checks",
+     "k": "term",
+     "cmd": "Encryption",
+     "d": "تشفير at rest و in transit افتراضياً؟"
+    },
+    {
+     "g": "Security checks",
+     "k": "term",
+     "cmd": "Identity and access",
+     "d": "MFA، أدوار، أقل صلاحية"
+    },
+    {
+     "g": "Security checks",
+     "k": "term",
+     "cmd": "Availability (SLA)",
+     "d": "نسبة التوفر الموعودة والتعويض"
+    },
+    {
+     "g": "Security checks",
+     "k": "term",
+     "cmd": "Certifications",
+     "d": "ISO 27001، SOC 2"
+    },
+    {
+     "g": "Security checks",
+     "k": "term",
+     "cmd": "Backup and exit",
+     "d": "سهولة وتكلفة النسخ الاحتياطي والمغادرة"
+    }
+   ],
    "questions": [
     {
      "id": "L2-001",
@@ -1661,6 +1965,44 @@
    "title": "Lab 3",
    "name": "VM Tutorial, Part 6: Snapshots",
    "nameAr": "الآلة الافتراضية — اللقطات Snapshots",
+   "commands": [
+    {
+     "g": "Power off",
+     "k": "cmd",
+     "cmd": "sudo poweroff",
+     "d": "إطفاء نظيف، ثم كلمة مرور student، وانتظر Powered off"
+    },
+    {
+     "g": "Take the snapshot",
+     "k": "menu",
+     "cmd": "VM > Snapshot",
+     "d": "قائمة اللقطات من شريط قوائم VMware"
+    },
+    {
+     "g": "Take the snapshot",
+     "k": "menu",
+     "cmd": "VM > Snapshot > Take Snapshot",
+     "d": "الاسم المقترح افتراضياً Snapshot 1"
+    },
+    {
+     "g": "Take the snapshot",
+     "k": "term",
+     "cmd": "Name: clean-install",
+     "d": "الوصف: Ubuntu Server 26.04.1 fresh install ثم Take Snapshot"
+    },
+    {
+     "g": "Manage and restore",
+     "k": "menu",
+     "cmd": "VM > Snapshot > Snapshot Manager",
+     "d": "يعرض كل اللقطات، و You Are Here = الحالة الحالية"
+    },
+    {
+     "g": "Manage and restore",
+     "k": "menu",
+     "cmd": "VM > Snapshot > Revert to Snapshot: clean-install",
+     "d": "يرجع للحالة النظيفة ويرمي التغييرات اللاحقة"
+    }
+   ],
    "questions": [
     {
      "id": "L3-001",
@@ -2004,6 +2346,158 @@
    "title": "Lab 4",
    "name": "Clone, Export, and Import Virtual Machines",
    "nameAr": "الاستنساخ والتصدير والاستيراد للآلات الافتراضية",
+   "commands": [
+    {
+     "g": "Clone (VMware menus)",
+     "k": "menu",
+     "cmd": "VM > Manage > Clone...",
+     "d": "يفتح Clone Virtual Machine Wizard (فقط لجهاز Powered off)"
+    },
+    {
+     "g": "Clone (VMware menus)",
+     "k": "menu",
+     "cmd": "Clone Source: An existing snapshot > clean-install",
+     "d": "كل نسخة تبدأ من نفس الحالة المعروفة"
+    },
+    {
+     "g": "Clone (VMware menus)",
+     "k": "menu",
+     "cmd": "Clone type: Linked clone / Full clone",
+     "d": "الفرق الوحيد في الـ wizard"
+    },
+    {
+     "g": "Clone (VMware menus)",
+     "k": "menu",
+     "cmd": "VM > Settings > Options > Advanced",
+     "d": "تفعيل Template mode ليستنسخ مستخدمون آخرون"
+    },
+    {
+     "g": "Clone (VMware menus)",
+     "k": "term",
+     "cmd": "Name: ubuntu-lab-linked / ubuntu-lab-full · C:\\VMs",
+     "d": "بدلاً من Clone of ubuntu-lab والمسار الافتراضي"
+    },
+    {
+     "g": "Password recovery",
+     "k": "menu",
+     "cmd": "VM > Power > Restart Guest",
+     "d": "ثم انقر داخل الشاشة واضغط Esc حتى تظهر GRUB"
+    },
+    {
+     "g": "Password recovery",
+     "k": "menu",
+     "cmd": "Advanced options for Ubuntu > (recovery mode)",
+     "d": "من قائمة GRUB"
+    },
+    {
+     "g": "Password recovery",
+     "k": "menu",
+     "cmd": "root — Drop to root shell prompt",
+     "d": "ثم Enter للصيانة؛ shell بصلاحية root بدون كلمة مرور"
+    },
+    {
+     "g": "Password recovery",
+     "k": "cmd",
+     "cmd": "mount -o remount,rw /",
+     "d": "يجعل القرص قابلاً للكتابة (يبدأ read-only)"
+    },
+    {
+     "g": "Password recovery",
+     "k": "cmd",
+     "cmd": "ls /home",
+     "d": "يعرض اسم المستخدم: student"
+    },
+    {
+     "g": "Password recovery",
+     "k": "cmd",
+     "cmd": "passwd student",
+     "d": "كلمة جديدة مرتين ← password updated successfully"
+    },
+    {
+     "g": "Password recovery",
+     "k": "cmd",
+     "cmd": "reboot",
+     "d": "ثم الدخول بـ student والكلمة الجديدة"
+    },
+    {
+     "g": "Fix the clone's identity",
+     "k": "cmd",
+     "cmd": "sudo hostnamectl set-hostname NEW-NAME",
+     "d": "لا رسالة = نجاح؛ الـ prompt يتغير بعد الدخول التالي"
+    },
+    {
+     "g": "Fix the clone's identity",
+     "k": "cmd",
+     "cmd": "hostnamectl",
+     "d": "الاسم، Virtualization: vmware، Machine ID"
+    },
+    {
+     "g": "Fix the clone's identity",
+     "k": "cmd",
+     "cmd": "ip a",
+     "d": "عنوان MAC و IP (VMware يعطي MAC جديداً)"
+    },
+    {
+     "g": "Fix the clone's identity",
+     "k": "cmd",
+     "cmd": "sudo rm /etc/machine-id",
+     "d": "حذف المعرّف المنسوخ مع القرص"
+    },
+    {
+     "g": "Fix the clone's identity",
+     "k": "cmd",
+     "cmd": "sudo systemd-machine-id-setup",
+     "d": "إنشاء Machine ID جديد"
+    },
+    {
+     "g": "Fix the clone's identity",
+     "k": "cmd",
+     "cmd": "sudo poweroff",
+     "d": "إطفاء صحيح قبل الخطوة التالية"
+    },
+    {
+     "g": "Export / Import",
+     "k": "menu",
+     "cmd": "File > Export to OVF...",
+     "d": "فقط لجهاز Powered off · المجلد C:\\VMs\\Exports"
+    },
+    {
+     "g": "Export / Import",
+     "k": "term",
+     "cmd": "ubuntu-lab-full  →  OVF (4 files)",
+     "d": "اسم بدون امتداد ← مجلد OVF"
+    },
+    {
+     "g": "Export / Import",
+     "k": "term",
+     "cmd": "ubuntu-lab-full.ova  →  one file",
+     "d": "امتداد .ova ← ملف واحد"
+    },
+    {
+     "g": "Export / Import",
+     "k": "term",
+     "cmd": ".ovf  .vmdk  .mf  .iso",
+     "d": "وصف XML · القرص · SHA checksums · قرص DVD إن كان متصلاً"
+    },
+    {
+     "g": "Export / Import",
+     "k": "menu",
+     "cmd": "Settings > CD/DVD (disconnect)",
+     "d": "قبل التصدير حتى لا تُنسخ الـ 2.7 GB iso"
+    },
+    {
+     "g": "Export / Import",
+     "k": "menu",
+     "cmd": "File > Open... (Ctrl+O)",
+     "d": "الاستيراد: اختر .ovf ← ubuntu-lab-imported في C:\\VMs\\Imported"
+    },
+    {
+     "g": "Troubleshooting",
+     "k": "menu",
+     "cmd": "Ctrl+G",
+     "d": "لوحة المفاتيح لا تكتب داخل الـ VM (أو انقر داخل الشاشة)"
+    }
+   ],
    "questions": [
     {
      "id": "L4-001",
@@ -3140,6 +3634,272 @@
    "title": "Lab 6",
    "name": "Docker Basics",
    "nameAr": "أساسيات Docker",
+   "commands": [
+    {
+     "g": "Connect over SSH",
+     "k": "cmd",
+     "cmd": "hostname -I",
+     "d": "في شاشة الـ VM: يعرض عنوان IP"
+    },
+    {
+     "g": "Connect over SSH",
+     "k": "cmd",
+     "cmd": "ssh student@IP-ADDRESS",
+     "d": "من PowerShell على Windows، ثم yes وكلمة المرور"
+    },
+    {
+     "g": "Part 1: first container",
+     "k": "cmd",
+     "cmd": "sudo docker --version",
+     "d": "التحقق من تثبيت Docker"
+    },
+    {
+     "g": "Part 1: first container",
+     "k": "cmd",
+     "cmd": "sudo docker run hello-world",
+     "d": "يسحب الصورة ويشغلها ← Hello from Docker!"
+    },
+    {
+     "g": "Part 2: nginx",
+     "k": "cmd",
+     "cmd": "sudo docker pull nginx:alpine",
+     "d": "سحب صورة nginx الصغيرة"
+    },
+    {
+     "g": "Part 2: nginx",
+     "k": "cmd",
+     "cmd": "sudo docker images",
+     "d": "عرض الصور المحلية"
+    },
+    {
+     "g": "Part 2: nginx",
+     "k": "cmd",
+     "cmd": "sudo docker run -d --name web1 -p 8080:80 nginx:alpine",
+     "d": "خلفية، اسم web1، منفذ المضيف 8080 ← منفذ الحاوية 80"
+    },
+    {
+     "g": "Part 2: nginx",
+     "k": "cmd",
+     "cmd": "sudo docker ps",
+     "d": "الحاويات العاملة: STATUS Up، PORTS 0.0.0.0:8080->80/tcp"
+    },
+    {
+     "g": "Part 2: nginx",
+     "k": "term",
+     "cmd": "http://IP-ADDRESS:8080",
+     "d": "فتح الصفحة من متصفح Windows"
+    },
+    {
+     "g": "Part 2: nginx",
+     "k": "cmd",
+     "cmd": "sudo docker run -d --name web2 -p 8082:80 nginx:alpine",
+     "d": "حاوية ثانية بمنفذ مضيف مختلف (نفس المنفذ ← port is already allocated)"
+    },
+    {
+     "g": "Part 3: manage",
+     "k": "cmd",
+     "cmd": "sudo docker logs web1",
+     "d": "قراءة سجل الحاوية (حدّث المتصفح أولاً)"
+    },
+    {
+     "g": "Part 3: manage",
+     "k": "cmd",
+     "cmd": "sudo docker exec -it web1 sh",
+     "d": "shell داخل الحاوية"
+    },
+    {
+     "g": "Part 3: manage",
+     "k": "cmd",
+     "cmd": "ls /usr/share/nginx/html",
+     "d": "داخل الحاوية: ملفات موقع nginx، ثم exit"
+    },
+    {
+     "g": "Part 3: manage",
+     "k": "cmd",
+     "cmd": "sudo docker stop web1",
+     "d": "إيقاف ← ps لا يعرضها، ps -a يعرضها Exited"
+    },
+    {
+     "g": "Part 3: manage",
+     "k": "cmd",
+     "cmd": "sudo docker ps -a",
+     "d": "كل الحاويات بما فيها المتوقفة"
+    },
+    {
+     "g": "Part 3: manage",
+     "k": "cmd",
+     "cmd": "sudo docker start web1",
+     "d": "تشغيلها مجدداً"
+    },
+    {
+     "g": "Part 3: manage",
+     "k": "cmd",
+     "cmd": "sudo docker rm -f web1",
+     "d": "حذف إجباري (أضف web2 إن أنشأتها)"
+    },
+    {
+     "g": "Part 4: Dockerfile",
+     "k": "cmd",
+     "cmd": "mkdir mysite",
+     "d": "إنشاء مجلد المشروع"
+    },
+    {
+     "g": "Part 4: Dockerfile",
+     "k": "cmd",
+     "cmd": "cd mysite",
+     "d": "الدخول إليه"
+    },
+    {
+     "g": "Part 4: Dockerfile",
+     "k": "cmd",
+     "cmd": "echo '<h1>Hello from my container - YOUR NAME</h1>' > index.html",
+     "d": "إنشاء صفحة الويب"
+    },
+    {
+     "g": "Part 4: Dockerfile",
+     "k": "cmd",
+     "cmd": "printf 'FROM nginx:alpine\\nCOPY index.html /usr/share/nginx/html/index.html\\n' > Dockerfile",
+     "d": "إنشاء الـ Dockerfile بسطرين"
+    },
+    {
+     "g": "Part 4: Dockerfile",
+     "k": "cmd",
+     "cmd": "cat Dockerfile",
+     "d": "مراجعة المحتوى"
+    },
+    {
+     "g": "Part 4: Dockerfile",
+     "k": "term",
+     "cmd": "FROM nginx:alpine",
+     "d": "الصورة الأساسية (Layer 1)"
+    },
+    {
+     "g": "Part 4: Dockerfile",
+     "k": "term",
+     "cmd": "COPY index.html /usr/share/nginx/html/index.html",
+     "d": "نسخ ملفك داخل الصورة (Layer 2)"
+    },
+    {
+     "g": "Part 4: Dockerfile",
+     "k": "cmd",
+     "cmd": "sudo docker build -t mysite:v1 .",
+     "d": "-t اسم ووسم، النقطة = المجلد الحالي (تحذير DEPRECATED غير ضار)"
+    },
+    {
+     "g": "Part 4: Dockerfile",
+     "k": "cmd",
+     "cmd": "sudo docker run -d --name site1 -p 8081:80 mysite:v1",
+     "d": "تشغيل صورتك ← http://IP-ADDRESS:8081"
+    },
+    {
+     "g": "Part 5: volumes",
+     "k": "cmd",
+     "cmd": "sudo docker volume create mydata",
+     "d": "إنشاء volume يعيش على المضيف"
+    },
+    {
+     "g": "Part 5: volumes",
+     "k": "cmd",
+     "cmd": "sudo docker run --rm -v mydata:/data alpine sh -c \"echo hello > /data/a.txt\"",
+     "d": "حاوية تكتب في الـ volume ثم تُحذف (--rm)"
+    },
+    {
+     "g": "Part 5: volumes",
+     "k": "cmd",
+     "cmd": "sudo docker run --rm -v mydata:/data alpine cat /data/a.txt",
+     "d": "حاوية جديدة تقرأ ← hello رغم حذف الأولى"
+    },
+    {
+     "g": "Cleanup",
+     "k": "cmd",
+     "cmd": "sudo docker rm -f site1",
+     "d": "حذف حاوية موقعك"
+    },
+    {
+     "g": "Cleanup",
+     "k": "cmd",
+     "cmd": "sudo docker container prune -f",
+     "d": "حذف كل الحاويات المتوقفة (قبل rmi)"
+    },
+    {
+     "g": "Cleanup",
+     "k": "cmd",
+     "cmd": "sudo docker volume rm mydata",
+     "d": "حذف الـ volume"
+    },
+    {
+     "g": "Cleanup",
+     "k": "cmd",
+     "cmd": "sudo docker rmi mysite:v1 nginx:alpine alpine hello-world",
+     "d": "حذف الصور"
+    },
+    {
+     "g": "Options",
+     "k": "term",
+     "cmd": "-d",
+     "d": "تشغيل في الخلفية (detached)"
+    },
+    {
+     "g": "Options",
+     "k": "term",
+     "cmd": "--name web1",
+     "d": "تسمية الحاوية"
+    },
+    {
+     "g": "Options",
+     "k": "term",
+     "cmd": "-p 8080:80",
+     "d": "منفذ المضيف : منفذ الحاوية"
+    },
+    {
+     "g": "Options",
+     "k": "term",
+     "cmd": "-it",
+     "d": "جلسة تفاعلية مع طرفية (مع exec ... sh)"
+    },
+    {
+     "g": "Options",
+     "k": "term",
+     "cmd": "--rm",
+     "d": "حذف الحاوية عند انتهائها"
+    },
+    {
+     "g": "Options",
+     "k": "term",
+     "cmd": "-v mydata:/data",
+     "d": "ربط الـ volume عند /data داخل الحاوية"
+    },
+    {
+     "g": "Options",
+     "k": "term",
+     "cmd": "-t mysite:v1",
+     "d": "اسم الصورة mysite والوسم v1"
+    },
+    {
+     "g": "Troubleshooting",
+     "k": "cmd",
+     "cmd": "sudo systemctl start docker",
+     "d": "Cannot connect to the Docker daemon"
+    },
+    {
+     "g": "Troubleshooting",
+     "k": "term",
+     "cmd": "permission denied ... docker.sock",
+     "d": "نسيت sudo"
+    },
+    {
+     "g": "Troubleshooting",
+     "k": "term",
+     "cmd": "name is already in use",
+     "d": "sudo docker rm -f NAME ثم أعد التشغيل"
+    },
+    {
+     "g": "Troubleshooting",
+     "k": "term",
+     "cmd": "port is already allocated",
+     "d": "منفذ مضيف آخر، أو احذف الحاوية القديمة"
+    }
+   ],
    "questions": [
     {
      "id": "L6-001",

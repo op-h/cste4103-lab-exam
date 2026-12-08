@@ -54,6 +54,7 @@ button{cursor:pointer}
 .icon-btn:hover{border-color:var(--line-2)}
 
 main{padding-block:24px 64px}
+.layout>main.wrap{max-width:none;padding-inline:0}
 .card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:22px}
 .stack>*+*{margin-top:16px}
 h1,h2,h3{line-height:1.35;margin:0}
@@ -260,6 +261,56 @@ dialog .row{display:flex;gap:10px;justify-content:flex-start}
 .loader{padding:60px 0;text-align:center;color:var(--ink-3)}
 footer.site{color:var(--ink-3);font-size:13.5px;text-align:center;padding:10px 16px 30px}
 
+
+/* ---------- layout + command notebook panel ---------- */
+.layout{max-width:820px;margin-inline:auto;padding-inline:16px}
+.layout>main{min-width:0}
+.cp-open-btn{display:inline-flex;gap:6px;align-items:center;font-weight:600;font-size:14px}
+.nb-card{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.nb-card p{margin:0;flex:1;min-width:200px;color:var(--ink-2);font-size:14.5px}
+.in-quiz .cp-open-btn{display:none}
+.in-quiz .cmdpanel:not(.open){display:none}
+.scrim{position:fixed;inset:0;background:rgb(10 14 20 / .45);z-index:40}
+.cmdpanel{position:fixed;inset-block:0;inset-inline-end:0;width:min(410px,94vw);z-index:50;background:var(--surface);border-inline-start:1px solid var(--line);box-shadow:0 0 40px rgb(0 0 0 / .2);display:flex;flex-direction:column;translate:-105% 0;visibility:hidden;transition:translate .25s ease,visibility 0s linear .25s}
+.cmdpanel.open{translate:0 0;visibility:visible;transition:translate .25s ease}
+@media (min-width:1180px){
+  body:not(.in-quiz) .layout{max-width:1260px;display:grid;grid-template-columns:minmax(0,1fr) 380px;gap:24px;align-items:start}
+  body:not(.in-quiz) .topbar .wrap{max-width:1260px}
+  body:not(.in-quiz) .cmdpanel{position:sticky;top:74px;inset:auto;width:auto;translate:none;visibility:visible;transition:none;box-shadow:var(--shadow);border:1px solid var(--line);border-radius:var(--radius);margin-block:24px;max-height:calc(100dvh - 98px);z-index:1}
+  body:not(.in-quiz) .cp-close,body:not(.in-quiz) .cp-open-btn,body:not(.in-quiz) .nb-card,body:not(.in-quiz) .scrim{display:none}
+}
+.cp-head{display:flex;align-items:center;gap:10px;padding:16px 16px 10px}
+.cp-head h2{margin-inline-end:auto;font-size:1.05rem}
+.cp-tabs{display:flex;gap:6px;padding:0 16px;flex-wrap:wrap}
+.cp-tab{border:1.5px solid var(--line);background:var(--surface);border-radius:9px;padding:3px 10px;font-family:var(--mono);font-size:13px;color:var(--ink-2)}
+.cp-tab[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
+.cp-tools{display:flex;gap:8px;align-items:center;padding:10px 16px 6px;flex-wrap:wrap}
+.cp-tools input[type=search]{flex:1;min-width:140px;border:1.5px solid var(--line);border-radius:9px;background:var(--surface-2);padding:6px 10px;font-size:14px}
+.cp-tools input[type=search]:focus{border-color:var(--accent);outline:none}
+.memo{display:inline-flex;align-items:center;gap:6px;font-size:13.5px;color:var(--ink-2);cursor:pointer;white-space:nowrap}
+.memo input{accent-color:var(--accent);margin:0}
+.cp-sub{margin:0;padding:2px 16px 8px;font-size:13px;color:var(--ink-3);border-bottom:1px solid var(--line)}
+.cp-list{overflow-y:auto;padding:4px 16px 20px;flex:1;overscroll-behavior:contain}
+.cp-list h3{font-size:12.5px;font-weight:600;color:var(--accent);margin:16px 0 8px;font-family:var(--mono);text-align:left;direction:ltr}
+.cp-list ul{list-style:none;margin:0;padding:0;display:grid;gap:7px}
+.cp-item{border:1px solid var(--line);border-radius:10px;padding:8px 10px;background:var(--surface)}
+.cp-item .cp-cmd{display:flex;gap:6px;align-items:flex-start;direction:ltr;text-align:left}
+.cp-item .cp-cmd code{flex:1;min-width:0;background:none;border:0;padding:0;overflow-wrap:anywhere;line-height:1.55;font-size:13.5px}
+.cp-item.k-cmd .cp-cmd{background:#0f1720;color:#dfe7ef;border-radius:7px;padding:6px 8px}
+.cp-item.k-cmd .cp-cmd code::before{content:"$ ";color:#6f8296}
+.cp-item.k-menu .cp-cmd code{font-family:var(--font);font-weight:600;font-size:14px}
+.cp-item.k-menu .sep{color:var(--accent);padding-inline:3px}
+.cp-item.k-term .cp-cmd code{font-family:var(--font);font-weight:700;font-size:14px}
+.cp-item .cp-desc{margin:5px 0 0;font-size:13.5px;color:var(--ink-2);line-height:1.6}
+.cp-lab{font-family:var(--mono);font-size:11.5px;color:var(--ink-3);margin-inline-start:6px}
+.copy{flex:none;border:0;background:none;color:#8aa0b5;font-size:12px;padding:0 2px;border-radius:5px;font-family:var(--font)}
+.copy:hover{color:#fff}
+.memo-on .cp-item{cursor:pointer}
+.memo-on .cp-item:not(.revealed) .cp-cmd code{filter:blur(6px);-webkit-user-select:none;user-select:none}
+.memo-on .cp-item:not(.revealed) .copy{visibility:hidden}
+.memo-on .cp-item:not(.revealed)::after{content:"اضغط لإظهار الأمر";display:block;font-size:12px;color:var(--accent);margin-top:4px}
+.cp-empty{color:var(--ink-3);text-align:center;padding:20px 0;font-size:14px}
+@media (prefers-reduced-motion:reduce){.cmdpanel{transition:none}}
 @media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
 @media (max-width:560px){
   body{font-size:15.5px}
@@ -278,10 +329,15 @@ footer.site{color:var(--ink-3);font-size:13.5px;text-align:center;padding:10px 1
       <span class="brand-mark" aria-hidden="true">4103</span>
       <span>محاكي الامتحان العملي<small>Cloud Computing · Lab Exam</small></span>
     </button>
+    <button class="icon-btn cp-open-btn" type="button" data-open-panel aria-controls="cmdpanel"><span aria-hidden="true">⌘</span> الأوامر</button>
     <button class="icon-btn" id="theme-btn" type="button" aria-label="تبديل الوضع الليلي">◐</button>
   </div>
 </header>
-<main class="wrap" id="app"><div class="loader">جارِ تحميل بنك الأسئلة…</div></main>
+<div class="layout">
+  <main class="wrap" id="app"><div class="loader">جارِ تحميل بنك الأسئلة…</div></main>
+  <aside class="cmdpanel" id="cmdpanel" aria-label="دفتر الأوامر" tabindex="-1"></aside>
+</div>
+<div class="scrim" id="scrim" hidden></div>
 <footer class="site">الأسئلة مأخوذة حصراً من مختبرات المادة (Lab 1, 2, 3, 4, 6). تقدّمك محفوظ في هذا المتصفح فقط.</footer>
 <p id="sr-status" class="visually-hidden" role="status" aria-live="polite"></p>
 <dialog id="confirm-dlg"><p id="confirm-msg"></p><div class="row"><button class="btn primary" value="ok" id="confirm-ok">نعم</button><button class="btn" value="cancel" id="confirm-cancel">إلغاء</button></div></dialog>
@@ -371,7 +427,7 @@ function loadBank(data) {
       const qq = { ...q, labId: s.id, labTitle: q.lab || s.title };
       Q.set(q.id, qq); qs.push(qq);
     }
-    SECTIONS.push({ id: s.id, title: s.title, name: s.name, nameAr: s.nameAr, questions: qs });
+    SECTIONS.push({ id: s.id, title: s.title, name: s.name, nameAr: s.nameAr, questions: qs, commands: Array.isArray(s.commands) ? s.commands : [] });
   }
   store.d.course = data.course;
 }
@@ -380,7 +436,7 @@ async function boot() {
     const r = await fetch("questions.json", { cache: "no-cache" });
     if (!r.ok) throw new Error(r.status);
     loadBank(await r.json());
-    renderHome();
+    renderPanel(); renderHome();
   } catch (e) {
     renderLoadFallback(e);
   }
@@ -393,7 +449,7 @@ function renderLoadFallback(err) {
     <p class="small muted" id="bank-err"></p></section>`;
   $("#bank-file").addEventListener("change", async e => {
     const f = e.target.files[0]; if (!f) return;
-    try { loadBank(JSON.parse(await f.text())); renderHome(); }
+    try { loadBank(JSON.parse(await f.text())); renderPanel(); renderHome(); }
     catch (er) { $("#bank-err").textContent = "خطأ في الملف: " + er.message; }
   });
 }
@@ -451,7 +507,7 @@ function scopeLabel(scope) { if (scope === "all") return "كل المختبرا�
 
 /* ---------- HOME ---------- */
 function renderHome() {
-  S = null; window.scrollTo({ top: 0 });
+  S = null; window.scrollTo({ top: 0 }); document.body.classList.remove("in-quiz");
   const p = store.d.prefs;
   if (p.scope !== "all" && !SECTIONS.some(s => s.id === p.scope)) p.scope = "all";
   const total = Q.size, hist = store.d.history;
@@ -516,6 +572,11 @@ function renderHome() {
       </div>
     </section>
 
+    <section class="card nb-card">
+      <p><b>دفتر الأوامر</b> — كل أمر ومسار قائمة ومصطلح في كل مختبر، مع وضع الحفظ لتختبر ذاكرتك.</p>
+      <button class="btn" type="button" data-open-panel aria-controls="cmdpanel">افتح الدفتر</button>
+    </section>
+
     <section class="card">
       <div class="step-h"><h2>مراجعة أخطائي</h2></div>
       <p class="muted small" style="margin:0 0 12px">الأسئلة التي كانت آخر إجابة لك عليها خاطئة، من كل المحاولات السابقة.</p>
@@ -568,6 +629,7 @@ function renderHome() {
 
 /* ---------- QUIZ ---------- */
 function renderQuestion() {
+  document.body.classList.add("in-quiz"); closePanel(false);
   const it = S.items[S.idx], q = Q.get(it.id), n = S.items.length;
   const done = Object.values(S.res), ok = done.filter(r => r.ok).length;
   $("#app").innerHTML = `
@@ -883,6 +945,7 @@ function finishSession() {
   renderResults(done);
 }
 function renderResults(sess) {
+  document.body.classList.remove("in-quiz");
   const ids = sess.items.map(i => i.id);
   const answered = ids.filter(id => sess.res[id]);
   const wrong = answered.filter(id => !sess.res[id].ok);
@@ -949,6 +1012,96 @@ function wrongItemHTML(q, r) {
     ${q.explain ? `<p class="fb-explain">${fmtAr(q.explain)}</p>` : ""}
   </article>`;
 }
+
+
+/* ---------- command notebook (side panel) ---------- */
+store.d.panel ??= { lab: "lab6", memo: false };
+let panelQuery = "", panelOpener = null;
+const docked = () => matchMedia("(min-width:1180px)").matches && !document.body.classList.contains("in-quiz");
+function itemHTML(c, labTitle) {
+  const k = ["cmd", "menu", "term"].includes(c.k) ? c.k : "cmd";
+  const text = k === "menu" ? String(c.cmd).split(" > ").map(esc).join('<span class="sep">›</span>') : esc(c.cmd);
+  const memo = store.d.panel.memo;
+  return `<li class="cp-item k-${k}" data-cmd="${esc(c.cmd)}"${memo ? ' tabindex="0" role="button" aria-label="إظهار: ' + esc(c.d || "") + '"' : ""}>
+    <div class="cp-cmd"><code>${text}</code>${k === "cmd" ? `<button class="copy" type="button" aria-label="نسخ الأمر">نسخ</button>` : ""}</div>
+    <p class="cp-desc">${fmtAr(c.d || "")}${labTitle ? `<span class="cp-lab">${esc(labTitle)}</span>` : ""}</p></li>`;
+}
+function renderPanel() {
+  const P = store.d.panel, el = $("#cmdpanel");
+  if (!SECTIONS.some(s => s.id === P.lab)) P.lab = SECTIONS[0]?.id;
+  el.innerHTML = `
+    <div class="cp-head"><h2>دفتر الأوامر</h2><button class="icon-btn cp-close" type="button" aria-label="إغلاق">✕</button></div>
+    <div class="cp-tabs" aria-label="المختبر">${SECTIONS.map(s => `<button class="cp-tab" type="button" data-lab="${esc(s.id)}" aria-pressed="${s.id === P.lab}">${esc(s.title)}</button>`).join("")}</div>
+    <div class="cp-tools">
+      <input type="search" id="cp-q" placeholder="ابحث في كل المختبرات…" dir="auto" aria-label="بحث في الأوامر" value="${esc(panelQuery)}">
+      <label class="memo"><input type="checkbox" id="cp-memo" ${P.memo ? "checked" : ""}> وضع الحفظ</label>
+    </div>
+    <p class="cp-sub" id="cp-sub"></p>
+    <div class="cp-list" id="cp-list"></div>`;
+  renderPanelList();
+}
+function renderPanelList() {
+  const P = store.d.panel, list = $("#cp-list"); if (!list) return;
+  const q = panelQuery.trim().toLowerCase();
+  $("#cmdpanel").classList.toggle("memo-on", !!P.memo);
+  let html = "", count = 0;
+  if (q) {
+    for (const s of SECTIONS) {
+      const hits = s.commands.filter(c => (c.cmd + " " + (c.d || "") + " " + (c.g || "")).toLowerCase().includes(q));
+      count += hits.length;
+      html += hits.map(c => itemHTML(c, s.title)).join("");
+    }
+    html = count ? `<ul>${html}</ul>` : `<p class="cp-empty">لا نتائج لـ «${esc(panelQuery)}»</p>`;
+    $("#cp-sub").textContent = `${count} نتيجة في كل المختبرات`;
+  } else {
+    const s = SECTIONS.find(x => x.id === P.lab); const groups = new Map();
+    for (const c of s?.commands || []) { const g = c.g || ""; if (!groups.has(g)) groups.set(g, []); groups.get(g).push(c); }
+    for (const [g, arr] of groups) html += `${g ? `<h3>${esc(g)}</h3>` : ""}<ul>${arr.map(c => itemHTML(c)).join("")}</ul>`;
+    const nCmd = (s?.commands || []).filter(c => (c.k || "cmd") === "cmd").length;
+    $("#cp-sub").textContent = s ? `${s.name} · ${nCmd ? nCmd + " أمر طرفية، " : "لا أوامر طرفية — "}${s.commands.length} عنصر للحفظ` : "";
+    if (!html) html = `<p class="cp-empty">لا عناصر لهذا المختبر بعد.</p>`;
+  }
+  list.innerHTML = html; list.scrollTop = 0;
+}
+function openPanel(opener) {
+  if (docked()) { $("#cp-q")?.focus(); return; }
+  panelOpener = opener || null;
+  const el = $("#cmdpanel"); el.classList.add("open"); el.setAttribute("role", "dialog"); el.setAttribute("aria-modal", "true");
+  $("#scrim").hidden = false; document.body.style.overflow = "hidden";
+  setTimeout(() => $(".cp-close", el)?.focus(), 30);
+}
+function closePanel(restoreFocus = true) {
+  const el = $("#cmdpanel"); if (!el.classList.contains("open")) return;
+  el.classList.remove("open"); el.removeAttribute("role"); el.removeAttribute("aria-modal");
+  $("#scrim").hidden = true; document.body.style.overflow = "";
+  if (restoreFocus && panelOpener?.isConnected) panelOpener.focus();
+}
+document.addEventListener("click", e => { const b = e.target.closest("[data-open-panel]"); if (b) openPanel(b); });
+$("#scrim").addEventListener("click", () => closePanel());
+document.addEventListener("keydown", e => { if (e.key === "Escape" && $("#cmdpanel").classList.contains("open")) closePanel(); });
+$("#cmdpanel").addEventListener("click", async e => {
+  if (e.target.closest(".cp-close")) return closePanel();
+  const tab = e.target.closest(".cp-tab");
+  if (tab) { store.d.panel.lab = tab.dataset.lab; store.save(); panelQuery = ""; $("#cp-q").value = ""; $$(".cp-tab").forEach(t => t.setAttribute("aria-pressed", t === tab)); return renderPanelList(); }
+  const copy = e.target.closest(".copy");
+  if (copy) {
+    const li = copy.closest(".cp-item");
+    try { await navigator.clipboard.writeText(li.dataset.cmd); copy.textContent = "✓ نُسخ"; } catch { copy.textContent = "تعذّر"; }
+    setTimeout(() => copy.textContent = "نسخ", 1400); return;
+  }
+  const item = e.target.closest(".cp-item");
+  if (item && store.d.panel.memo) item.classList.toggle("revealed");
+});
+$("#cmdpanel").addEventListener("keydown", e => {
+  const item = e.target.closest?.(".cp-item");
+  if (item && store.d.panel.memo && (e.key === "Enter" || e.key === " ")) { e.preventDefault(); item.classList.toggle("revealed"); }
+});
+$("#cmdpanel").addEventListener("input", e => {
+  if (e.target.id === "cp-q") { panelQuery = e.target.value; renderPanelList(); }
+});
+$("#cmdpanel").addEventListener("change", e => {
+  if (e.target.id === "cp-memo") { store.d.panel.memo = e.target.checked; store.save(); renderPanelList(); }
+});
 
 $("#home-link").addEventListener("click", () => { if (S) saveSession(); if (SECTIONS.length) renderHome(); });
 boot();
